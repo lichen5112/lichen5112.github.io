@@ -1,0 +1,21 @@
+---
+title: 'Integrating ecosystem services and avian biodiversity for the construction of ecological security patterns: A case study of the Central Yunnan Urban Agglomeration'
+date: 2026-09-15 00:01:00 +0800
+selected: false
+role: coauthor
+lang: en
+esi: false
+pub: Journal of Cleaner Production
+pub_post: ', 2026, 580: 149647.'
+pub_date: '2026'
+authors:
+- Wei J W
+- Tao C C
+- Li C
+- et al.
+badges:
+- text: SCI 中科院1区 TOP
+  style: badge-q1
+- text: JCR 1区
+  style: badge-meta
+---

@@ -1,0 +1,43 @@
+<div id="projects" class="my-3 bg-white shadow-sm rounded-xl anchor-section">
+    <h6 class="p-3 mb-0 border-bottom border-gray section-card-title">
+        <i class="fas fa-project-diagram"></i>科研项目
+    </h6>
+    <div class="px-3 px-md-4 py-3 small">
+        {% if site.data.profile.projects_pi %}
+        <div class="font-weight-bold text-dark mb-2">主持项目</div>
+        <ul class="pl-3 mb-3">
+            {% for proj in site.data.profile.projects_pi %}
+            <li class="mb-2">
+                <span class="font-weight-bold text-dark">{{ proj.source }}</span>：“{{ proj.title }}”
+                <span class="text-muted">（{{ proj.code }}）</span>
+                <span class="badge-acad badge-q1 ml-1">{{ proj.role }}</span>
+            </li>
+            {% endfor %}
+        </ul>
+        {% endif %}
+
+        {% if site.data.profile.projects_participated %}
+        <div class="font-weight-bold text-dark mb-2 pt-2 border-top border-gray">参与科研项目</div>
+        <ul class="pl-3 mb-3">
+            {% for proj in site.data.profile.projects_participated %}
+            <li class="mb-2">
+                <span class="font-weight-bold text-dark">{{ proj.source }}</span>：“{{ proj.title }}”
+                <span class="text-muted">（{{ proj.code }}）</span>
+                <span class="badge-acad badge-meta ml-1">{{ proj.role }}</span>
+            </li>
+            {% endfor %}
+        </ul>
+        {% endif %}
+
+        {% if site.data.profile.patents %}
+        <div class="font-weight-bold text-dark mb-2 pt-2 border-top border-gray">发明专利</div>
+        <ul class="pl-3 mb-0">
+            {% for pat in site.data.profile.patents %}
+            <li class="mb-1">
+                <span class="font-weight-bold text-dark">《{{ pat.title }}》</span>，{{ pat.inventors }}，{{ pat.institution }}，<span class="text-muted">{{ pat.date }}</span>
+            </li>
+            {% endfor %}
+        </ul>
+        {% endif %}
+    </div>
+</div>

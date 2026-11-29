@@ -1,58 +1,112 @@
-primary_name: "Your Name"
-secondary_name: ""
-navbar_name: "Your Name"
+primary_name: "李琛"
+secondary_name: "Chen Li"
+navbar_name: "李琛"
 
 positions:
-- name: Title or Position
-- name: Affiliation Name
-  logo: /assets/images/badges/MIT_Social_circle.png  # Logo is optional
+- name: 南京师范大学 · 地理科学学院
+- name: 人文地理学 · 博士研究生（在读）
 
+email: "lichen5112@qq.com"
+gscholar: "https://scholar.google.com/citations?user=DvN8ktgAAAAJ&hl=zh-CN"
+orcid: "0000-0002-4627-6841"
+github: lichen5112
 
-email: "your@email.com"
-# cv_link: link-to-your-cv-file
-gscholar: xFmQpf4AAAAJ  # This is an example, replace it with your own Google Scholar ID
-github: your_github_id
-twitter: your_twitter_id  # Do not include the '@' symbol
-# linkedin: your-linked-in-id
-# orcid: 0000-0000-0000-0000
+research_interests:
+- 土地利用转型
+- 乡村地域多功能演化
+- 城乡发展与土地利用
+- 生态系统服务与生态安全
 
-short_bio_text_justify: false
+short_bio_text_justify: true
 short_bio: >-
   <p>
-    A <a href="https://en.wikipedia.org/wiki/Bicolor_cat" target="_blank">bicolor cat</a> is a cat with white fur combined with fur of some other colour, for example solid black, tabby, or colourpointed.
+    现为<strong>南京师范大学地理科学学院</strong>人文地理学在读博士研究生。主要关注<strong>土地利用转型</strong>、<strong>乡村地域多功能演化</strong>、<strong>城乡发展与土地利用</strong>以及<strong>生态系统服务与生态安全</strong>等研究方向。
   </p>
-  <p>
-    There are various patterns of a bicolour cat. These range from the Van-patterned (colour on the crown of the head 
-    and the tail only) to a solid colour with a throat locket or medallion. Bicolour coats are found in many cat breeds, 
-    as well as being common in domestic longhair and domestic shorthair cats.
+  <p class="mb-0">
+    主持江苏省研究生科研创新计划及云南师范大学研究生科研创新基金项目，参与多项国家自然科学基金、国家社会科学基金及省级重点科研项目。在 <em>Habitat International</em>、<em>GIScience &amp; Remote Sensing</em>、<em>Journal of Cleaner Production</em>、<em>Chinese Geographical Science</em>、<em>Ecological Indicators</em> 以及《地理研究》《经济地理》《生态学报》《长江流域资源与环境》等国内外学术期刊发表论文 40 余篇（其中第一/通讯作者论文 16 篇，2 篇 SCI 论文入选 ESI 高被引论文），获授权发明专利 1 项；担任国际期刊 <em>Ecological Indicators</em> Advisory Board Member 及十余本国际期刊审稿人。
   </p>
 
-portrait_url: /assets/images/photos/portrait.jpg
-portrait_caption: >-
-  Photo by Manja Vitolic on Unsplash (this caption is optional, comment it out to disable).
+portrait_url: /assets/images/photos/cat_avatar.jpg
+portrait_caption: "校园里的小猫"
 
 education:
-- name: Massachusetts Institute of Technology
-  logo: /assets/images/badges/MIT_Social_circle.png
-  position: >- 
-    Department of Electrical Engineering and Computer Science <br/>
-    Ph.D. Student
-  date: Sep. 2024 - present
-- name: Peking University
-  logo: /assets/images/badges/PKU_red.png
-  position: B.S. in Computer Science
-  date: Sep. 2019 - Jul. 2021
+- name: 南京师范大学
+  logo: /assets/images/badges/njnu.png
+  dept: 地理科学学院 · 人文地理学
+  position: 博士研究生（在读）
+  date: 2023.09 – 2027.07
+- name: 云南师范大学
+  logo: /assets/images/badges/ynnu.png
+  dept: 地理学部 · 人文地理学
+  position: 硕士研究生
+  date: 2020.09 – 2023.07
+- name: 云南大学
+  logo: /assets/images/badges/ynu.png
+  dept: 地球科学学院 · 人文地理与城乡规划
+  position: 本科
+  date: 2016.09 – 2020.07
 
-# experience:
-# - name: Peking University
-#   logo: /assets/images/badges/PKU_red.png
-#   position: Research Intern
-#   date: Sep. 2019 - Jul. 2021
+projects_pi:
+- title: 长三角城市群生态系统服务供需与国土空间优化研究
+  source: 江苏省研究生科研创新计划
+  code: KYCX24_1818
+  role: 主持（已结项）
+- title: 面向生态系统健康维护的国家生态屏障区生态安全格局优化研究—以川滇生态屏障区为例
+  source: 云南师范大学研究生科研创新基金项目
+  code: YJSJJ22-B106
+  role: 主持（已结项）
 
-awards:
-- name: Award Name 2
-  date: 2024
-- name: Award Name 1 
-  date: 2021
-- name: A quick brown fox jumps over the lazy dog and runs away award
-  date: 2021
+projects_participated:
+- title: 发达地区土地利用系统演变与乡村转型的互馈机制研究—以江苏省为例
+  source: 国家自然科学基金
+  code: "42671341"
+  role: 主要参与
+- title: 乡村地域多功能演化与土地利用转型时空耦合研究—以江苏省为例
+  source: 国家自然科学基金
+  code: "42271264"
+  role: 主要参与
+- title: 云南山地资源梯度开发与贫困农户生计耦合发展机理研究
+  source: 国家自然科学基金
+  code: "41761037"
+  role: 参与
+- title: 澜湄流域“水-能-粮-生”纽带风险传导机制与协同治理研究
+  source: 国家社会科学基金（青年项目）
+  code: "26CGJ056"
+  role: 主要参与
+- title: 西南边境民族地区景观生态风险评价及生态安全格局优化构建研究
+  source: 国家社会科学基金（青年项目）
+  code: "23CMZ045"
+  role: 主要参与
+- title: 云南城镇化土地梯度开发生态环境效应及空间优化重组研究
+  source: 云南省科技厅基础研究专项重点项目
+  code: "202401AS070037（2024–2027）"
+  role: 主要参与
+- title: 云南基本实现社会主义现代化进程中推进新型城镇化研究
+  source: 云南省哲学社会科学规划社会智库项目
+  code: SHZK2021415
+  role: 主要参与
+
+patents:
+- title: 基于近远程耦合协调模型的评估方法、系统及存储介质
+  inventors: 吴映梅, <strong>李琛</strong>, 高彬嫔, 武燕, 王梦娇, 郑可君, 张超
+  institution: 云南师范大学
+  date: "2024.04.09"
+
+service:
+  editorial:
+  - journal: Ecological Indicators
+    role: Advisory Board Member
+    date: "2022.01 – 至今"
+    cover: /assets/images/journals/ecological_indicators.jpg
+  reviewers:
+  - Technological Forecasting and Social Change
+  - Cities
+  - Land Use Policy
+  - Environmental Impact Assessment Review
+  - Journal of Cleaner Production
+  - Ecological Indicators
+  - Applied Geography
+  - Land Degradation & Development
+  - Journal of Environmental Management
+  - Environmental Development
+  - Global Ecology and Conservation

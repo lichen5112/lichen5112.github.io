@@ -2,9 +2,10 @@ homepage:
   show_experience: true
   show_news: true
   show_selected_publications: true
-  num_news: 10
+  show_projects: true
+  show_service: true
+  num_news: 5
 
-# Feel free to replace the footer text if you would like to, but I will greatly appreciate it 
-# if you keep the link to the template so that more people can benefit from it. Thanks!
+# 保留模板出处致谢（MIT License），并明确标注辅助生成代码的大模型
 footer_text: >-
-  <a href="https://github.com/luost26/academic-homepage" target="_blank"><i class="fas fa-pencil-ruler"></i> academic-homepage</a>
+  模板基于 <a href="https://github.com/luost26/academic-homepage" target="_blank" rel="noopener noreferrer"><i class="fas fa-pencil-ruler"></i> luost26/academic-homepage</a> · 代码由 <strong>Gemini 4 Neon</strong>（Google Antigravity）辅助生成

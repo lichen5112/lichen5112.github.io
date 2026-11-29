@@ -1,0 +1,80 @@
+# 日常的我：个人标签、随笔、喜欢的表情包与小收藏
+# 以后想新增随笔、标签或喜欢的物品，直接在这里编辑即可
+
+subtitle: "科研之外的碎片记录——保持认真，也保持一点幽默感。"
+
+tags:
+- text: 努力ing
+  style: tag-blue
+  desc: 读博打怪升级中
+- text: 毕业中
+  style: tag-amber
+  desc: 论文与学位进度条缓慢推进
+- text: AI爱好者
+  style: tag-teal
+  desc: 爱折腾各类大模型与效率工具
+- text: 校园吸猫
+  style: tag-rose
+  desc: 路过学校小猫必停下来打招呼
+
+# 随笔列表（目前先留空，以后写完文章按下面注释格式添加即可）
+essays: []
+# 示例格式：
+# - title: 读博第三年的一些碎碎念
+#   date: "2026.12"
+#   summary: 关于研究节奏、写论文与生活平衡的几点记录。
+#   url: ""
+
+# 喜欢的表情包（支持点击查看大图）
+memes:
+- title: 学术的我
+  image: /assets/images/memes/meme_01_academic.jpg
+  featured: true
+- title: 办公的我
+  image: /assets/images/memes/meme_02_working.jpg
+  featured: false
+- title: 正在选择AI的我
+  image: /assets/images/memes/meme_03_choosing_ai.jpg
+  featured: true
+- title: 鞭策AI的我
+  image: /assets/images/memes/meme_04_whipping_ai.jpg
+  featured: true
+- title: 数据做错了的我
+  image: /assets/images/memes/meme_05_wrong_data.jpg
+  featured: true
+- title: 被大修的我
+  image: /assets/images/memes/meme_06_major_revision.jpg
+  featured: false
+- title: 被拒稿的我
+  image: /assets/images/memes/meme_07_rejected.jpg
+  featured: false
+- title: 被录用的我
+  image: /assets/images/memes/meme_08_accepted.jpg
+  featured: false
+- title: 惊讶的我
+  image: /assets/images/memes/meme_09_surprised.jpg
+  featured: false
+- title: 吃饭的我
+  image: /assets/images/memes/meme_10_eating.jpg
+  featured: false
+- title: 骑车的我
+  image: /assets/images/memes/meme_11_cycling.jpg
+  featured: false
+- title: 正在练习的我
+  image: /assets/images/memes/meme_12_practicing.jpg
+  featured: false
+- title: 星期四的我
+  image: /assets/images/memes/meme_13_thursday.jpg
+  featured: false
+
+# 喜欢的 xxx（预留兴趣栏，随时补充）
+favorites:
+- category: 校园日常
+  title: 学校里的小猫
+  note: 主页头像就是学校里常遇见的小橘猫，很乖很可爱。
+- category: 效率与探索
+  title: AI 工具与可视化
+  note: 喜欢尝试各种大模型辅助科研绘图、数据处理与网页搭建。
+- category: 持续更新中
+  title: 喜欢的书 / 电影 / 风景
+  note: 留个小位置，后续慢慢把喜欢的好物和旅途碎片填进来。
