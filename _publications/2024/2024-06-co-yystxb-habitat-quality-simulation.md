@@ -1,0 +1,21 @@
+---
+title: 滇中高原山地城市群土地利用及生境质量的时空演变与多情景模拟
+date: 2024-06-01 00:01:00 +0800
+selected: false
+role: coauthor
+lang: zh
+esi: false
+pub: 应用生态学报
+pub_post: '，2024，35(10): 2842–2852.'
+pub_date: '2024'
+authors:
+- 虞涵
+- 吴映梅
+- 李琛
+- 等
+badges:
+- text: CSCD
+  style: badge-meta
+- text: 中文核心
+  style: badge-meta
+---

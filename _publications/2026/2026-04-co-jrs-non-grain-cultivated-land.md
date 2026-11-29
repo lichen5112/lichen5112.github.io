@@ -1,0 +1,22 @@
+---
+title: 'The evolution mechanism of non-grain production of cultivated land in typical counties of Jiangsu Province, China: A human-land-industry perspective'
+date: 2026-08-15 00:01:00 +0800
+selected: false
+role: coauthor
+lang: en
+esi: false
+pub: Journal of Rural Studies
+pub_post: ', 2026, 124: 104188.'
+pub_date: '2026'
+authors:
+- Zhao Y H
+- Qiao W F
+- Tang J
+- Li C
+- Wang D H
+badges:
+- text: SSCI 中科院1区 TOP
+  style: badge-q1
+- text: JCR 1区
+  style: badge-meta
+---

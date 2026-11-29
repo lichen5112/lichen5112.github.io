@@ -1,42 +1,48 @@
-// aHR0cHM6Ly9naXRodWIuY29tL2x1b3N0MjYvYWNhZGVtaWMtaG9tZXBhZ2U=
+// Template base: https://github.com/luost26/academic-homepage
 $(function () {
-    lazyLoadOptions = {
-        scrollDirection: 'vertical',
-        effect: 'fadeIn',
-        effectTime: 300,
-        placeholder: "",
-        onError: function(element) {
-            console.log('[lazyload] Error loading ' + element.data('src'));
-        },
-        afterLoad: function(element) {
-            if (element.is('img')) {
-                // remove background-image style
-                element.css('background-image', 'none');
-                element.css('min-height', '0');
-            } else if (element.is('div')) {
-                // set the style to background-size: cover; 
-                element.css('background-size', 'cover');
-                element.css('background-position', 'center');
-            }
+    $('[data-toggle="tooltip"]').tooltip();
+
+    // 点击论文框架图或期刊封面查看大图
+    $(document).on('click', '.zoomable-figure', function () {
+        var src = $(this).attr('src');
+        var caption = $(this).data('caption') || $(this).attr('alt') || '配图预览';
+        $('#figureLightboxImg').attr('src', src).attr('alt', caption);
+        $('#figureLightboxCaption').text(caption);
+        $('#figureLightboxModal').modal('show');
+    });
+
+    // 移动端点击导航后自动收起折叠菜单
+    $('.navbar-nav .nav-link').on('click', function () {
+        if ($('.navbar-toggler').is(':visible')) {
+            $('#navbarResponsive').collapse('hide');
         }
+    });
+
+    // 首页滚动时同步高亮顶部锚点导航
+    var anchorLinks = document.querySelectorAll('.navbar a[data-nav-anchor]');
+    if (anchorLinks.length > 0 && document.getElementById('about')) {
+        var sectionIds = Array.prototype.map.call(anchorLinks, function (a) {
+            return a.getAttribute('data-nav-anchor');
+        });
+        function syncNavHighlight() {
+            var scrollPos = window.scrollY + 120;
+            var currentId = sectionIds[0];
+            for (var i = 0; i < sectionIds.length; i++) {
+                var sec = document.getElementById(sectionIds[i]);
+                if (sec && sec.offsetTop <= scrollPos) {
+                    currentId = sectionIds[i];
+                }
+            }
+            anchorLinks.forEach(function (a) {
+                var li = a.parentElement;
+                if (a.getAttribute('data-nav-anchor') === currentId) {
+                    li.classList.add('active');
+                } else {
+                    li.classList.remove('active');
+                }
+            });
+        }
+        window.addEventListener('scroll', syncNavHighlight, { passive: true });
+        syncNavHighlight();
     }
-
-    $('img.lazy, div.lazy:not(.always-load)').Lazy({visibleOnly: true, ...lazyLoadOptions});
-    $('div.lazy.always-load').Lazy({visibleOnly: false, ...lazyLoadOptions});
-
-    $('[data-toggle="tooltip"]').tooltip()
-
-    var $grid = $('.grid').masonry({
-        "percentPosition": true,
-        "itemSelector": ".grid-item",
-        "columnWidth": ".grid-sizer"
-    });
-    // layout Masonry after each image loads
-    $grid.imagesLoaded().progress(function () {
-        $grid.masonry('layout');
-    });
-
-    $(".lazy").on("load", function () {
-        $grid.masonry('layout');
-    });
-})
+});

@@ -1,0 +1,25 @@
+---
+title: “双碳”目标下长三角城市韧性与土地绿色利用效率的协同发展分析
+date: 2026-03-15 00:01:00 +0800
+selected: false
+role: coauthor
+lang: zh
+esi: false
+pub: 环境科学
+pub_post: '，2026，doi: 10.13227/j.hjkx.202605269.'
+pub_date: '2026'
+authors:
+- 汪德慧
+- 乔伟峰
+- 李琛
+- 等
+badges:
+- text: EI
+  style: badge-q2
+- text: CSCD
+  style: badge-meta
+- text: 中文核心
+  style: badge-meta
+- text: 网络首发
+  style: badge-special
+---

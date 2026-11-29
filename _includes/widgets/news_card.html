@@ -1,19 +1,31 @@
-{% assign news_by_year = site.news | sort: "date" | reverse | slice: 0, include.limit | group_by_exp: "item", "item.date | date: '%Y'" -%}
+{% assign recent_news = site.news | sort: "date" | reverse | slice: 0, include.limit -%}
 
-<div class="my-3 bg-white shadow-sm rounded-xl">
-    <h6 class="p-3 mb-0 border-bottom border-gray"><i class="fas fa-rss"></i> News</h6>
-    <div class="px-3 pb-1 small">
-        {% for year in news_by_year %}
-        <div class="media py-1 {% if not_first -%}border-top border-gray{%- endif %}">
-            {% assign not_first = true %}
-            <div class="mr-3 text-muted my-1">{{ year.name }}</div>
-            <div class="media-body">
-                {% for item in year.items %}
-                <div class="my-1 d-flex">
-                    <div>{{ item.title }}</div>
-                    <div class="ml-auto mt-auto text-muted no-break"><i>{{ item.date | date: "%b %d" }}</i></div>
+<div id="news" class="my-3 bg-white shadow-sm rounded-xl anchor-section">
+    <h6 class="p-3 mb-0 border-bottom border-gray d-flex justify-content-between align-items-center section-card-title">
+        <span><i class="fas fa-rss"></i>学术动态与研究进展</span>
+        <span class="small font-weight-normal text-muted">2026</span>
+    </h6>
+    <div class="px-3 px-md-4 py-2">
+        {% for item in recent_news %}
+        <div class="media align-items-center py-2 {% unless forloop.first %}border-top border-gray{% endunless %}">
+            {% if item.cover %}
+            <div class="news-cover-wrap mr-3">
+                <img
+                    src="{{ item.cover | relative_url }}"
+                    alt="{{ item.journal | default: '期刊封面' }}"
+                    class="news-cover-thumb zoomable-figure"
+                    data-caption="{{ item.journal }}（期刊封面）"
+                    title="点击查看大图">
+            </div>
+            {% endif %}
+            <div class="media-body small">
+                <div class="d-flex flex-wrap align-items-center mb-1">
+                    <span class="badge-acad badge-q1 mr-2">{{ item.date | date: "%Y" }}</span>
+                    {% if item.tag %}
+                    <span class="badge-acad {{ item.tag_style | default: 'badge-meta' }} mr-2">{{ item.tag }}</span>
+                    {% endif %}
                 </div>
-                {% endfor %}
+                <div class="news-text">{{ item.title }}</div>
             </div>
         </div>
         {% endfor %}

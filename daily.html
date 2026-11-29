@@ -1,0 +1,113 @@
+---
+layout: default
+title: 日常的我
+navbar_title: 日常的我
+---
+
+<div class="row">
+    <div class="col-lg-3 col-md-4">
+        <div class="sidebar-sticky">
+            {% include widgets/profile_card_mini.html %}
+        </div>
+    </div>
+    <div class="col-lg-9 col-md-8">
+        <div class="mt-3 d-md-none"></div>
+
+        <!-- 顶部简介 & 标签 -->
+        <div id="tags" class="card border-0 shadow-sm bg-white mb-3 anchor-section">
+            <h6 class="p-3 mb-0 border-bottom border-gray section-card-title">
+                <i class="fas fa-tags"></i>日常的我 · 我的标签
+            </h6>
+            <div class="card-body px-3 px-md-4 py-3">
+                <p class="small text-muted mb-3">{{ site.data.daily.subtitle }}</p>
+                <div class="row">
+                    {% for tag in site.data.daily.tags %}
+                    <div class="col-12 col-sm-6 mb-2">
+                        <div class="daily-tag-box">
+                            <span class="fun-tag {{ tag.style | default: 'tag-blue' }} mr-2"># {{ tag.text }}</span>
+                            <span class="small text-muted">{{ tag.desc }}</span>
+                        </div>
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+
+        <!-- 喜欢的表情包 -->
+        <div id="memes" class="card border-0 shadow-sm bg-white mb-3 anchor-section">
+            <h6 class="p-3 mb-0 border-bottom border-gray d-flex justify-content-between align-items-center section-card-title">
+                <span><i class="fas fa-laugh-beam"></i>喜欢的表情包</span>
+                <span class="small font-weight-normal text-muted">共 {{ site.data.daily.memes | size }} 张 · 点击可查看大图</span>
+            </h6>
+            <div class="card-body px-3 px-md-4 py-3">
+                <div class="row">
+                    {% for meme in site.data.daily.memes %}
+                    <div class="col-6 col-sm-4 col-lg-3 mb-3">
+                        <div class="meme-card">
+                            <div class="meme-img-box">
+                                <img
+                                    src="{{ meme.image | relative_url }}"
+                                    alt="{{ meme.title }}"
+                                    class="meme-img zoomable-figure"
+                                    data-caption="{{ meme.title }}"
+                                    loading="lazy"
+                                    title="点击查看大图">
+                            </div>
+                            <div class="meme-caption">{{ meme.title }}</div>
+                        </div>
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+
+        <!-- 我的随笔 -->
+        <div id="essays" class="card border-0 shadow-sm bg-white mb-3 anchor-section">
+            <h6 class="p-3 mb-0 border-bottom border-gray section-card-title">
+                <i class="fas fa-feather-alt"></i>我的随笔
+            </h6>
+            <div class="card-body px-3 px-md-4 py-3">
+                {% assign essay_count = site.data.daily.essays | size %}
+                {% if essay_count > 0 %}
+                    {% for essay in site.data.daily.essays %}
+                    <div class="py-2 {% unless forloop.first %}border-top border-gray{% endunless %}">
+                        <div class="d-flex justify-content-between align-items-baseline">
+                            <div class="font-weight-bold text-dark">{{ essay.title }}</div>
+                            <div class="small text-muted no-break">{{ essay.date }}</div>
+                        </div>
+                        {% if essay.summary %}
+                        <div class="small text-muted mt-1">{{ essay.summary }}</div>
+                        {% endif %}
+                    </div>
+                    {% endfor %}
+                {% else %}
+                <div class="empty-essay-box text-center py-4 px-3">
+                    <div class="mb-2 text-muted"><i class="far fa-edit fa-lg"></i></div>
+                    <div class="small text-dark font-weight-bold mb-1">随笔专栏 · 正在酝酿中</div>
+                    <div class="small text-muted">这里先留出一片安静的角落，未来会慢慢记录读博心得、工具笔记与生活碎片。</div>
+                </div>
+                {% endif %}
+            </div>
+        </div>
+
+        <!-- 喜欢的 xxx -->
+        <div id="favorites" class="card border-0 shadow-sm bg-white mb-3 anchor-section">
+            <h6 class="p-3 mb-0 border-bottom border-gray section-card-title">
+                <i class="fas fa-heart"></i>喜欢的日常与好物
+            </h6>
+            <div class="card-body px-3 px-md-4 py-3">
+                <div class="row">
+                    {% for fav in site.data.daily.favorites %}
+                    <div class="col-12 col-md-4 mb-2 mb-md-0">
+                        <div class="fav-box h-100">
+                            <div class="fav-cat mb-1">{{ fav.category }}</div>
+                            <div class="font-weight-bold text-dark small mb-1">{{ fav.title }}</div>
+                            <div class="small text-muted">{{ fav.note }}</div>
+                        </div>
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

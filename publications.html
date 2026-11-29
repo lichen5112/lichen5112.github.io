@@ -1,32 +1,125 @@
 ---
 layout: default
-title : Publications
-navbar_title: Publications
+title: 全部论文
+navbar_title: 全部论文
 body_attr: >-
   data-spy="scroll" data-target="#navbar-year" data-offset="100"
 ---
 
 {% assign pubs_by_year = site.publications | sort: "date" | reverse | group_by_exp: "item", "item.date | date: '%Y'" %}
+{% assign total_count = site.publications | size %}
+{% assign first_count = site.publications | where: "role", "first" | size %}
+{% assign coauthor_count = site.publications | where: "role", "coauthor" | size %}
+{% assign en_count = site.publications | where: "lang", "en" | size %}
+{% assign zh_count = site.publications | where: "lang", "zh" | size %}
+{% assign esi_count = site.publications | where: "esi", true | size %}
 
 <div class="row">
     <div class="col-12 col-lg-10">
-        {% for year in pubs_by_year %}
-        {% assign num_papers = year.items | size %}
-        <h2 class="pt-4" id="year-{{ year.name }}">{{ year.name }}</h2>
-        <div class="my-0 p-0 bg-white shadow-sm rounded-xl">
-            {% for item in year.items %}
-                {% include widgets/publication_item.html item=item hide_bottom_border=forloop.last first=forloop.first last=forloop.last %}
-            {% endfor %}
+        <div class="card border-0 shadow-sm bg-white mb-2">
+            <div class="card-body px-3 px-md-4 py-3">
+                <div class="d-flex flex-column flex-sm-row justify-content-between align-items-sm-baseline mb-2">
+                    <h5 class="mb-1 mb-sm-0"><i class="fas fa-file-alt text-primary mr-2"></i>全部发表论文</h5>
+                    <span class="small text-muted" id="pub-visible-summary">当前显示 {{ total_count }} 篇论文</span>
+                </div>
+                <div class="pub-filter-bar mt-2" role="group" aria-label="论文筛选">
+                    <button type="button" class="pub-filter-btn active" data-filter="all">全部 ({{ total_count }})</button>
+                    <button type="button" class="pub-filter-btn" data-filter="first">第一/通讯作者 ({{ first_count }})</button>
+                    <button type="button" class="pub-filter-btn" data-filter="coauthor">合作论文 ({{ coauthor_count }})</button>
+                    <button type="button" class="pub-filter-btn" data-filter="en">英文 SCI / SSCI ({{ en_count }})</button>
+                    <button type="button" class="pub-filter-btn" data-filter="zh">中文期刊 ({{ zh_count }})</button>
+                    <button type="button" class="pub-filter-btn" data-filter="esi">ESI 高被引 ({{ esi_count }})</button>
+                </div>
+            </div>
         </div>
+
+        {% for year in pubs_by_year %}
+        <section class="pub-year-section" data-year="{{ year.name }}">
+            <h4 class="pt-4 pb-1 mb-2 d-flex align-items-baseline" id="year-{{ year.name }}">
+                <span>{{ year.name }}</span>
+                <span class="small text-muted font-weight-normal ml-2 year-count-badge">（{{ year.items | size }} 篇）</span>
+            </h4>
+            <div class="my-0 p-0 bg-white shadow-sm rounded-xl">
+                {% for item in year.items %}
+                    {% include widgets/publication_item.html item=item hide_bottom_border=forloop.last first=forloop.first last=forloop.last %}
+                {% endfor %}
+            </div>
+        </section>
         {% endfor %}
     </div>
 
     <div class="col-2 d-none d-lg-block">
         <div id="navbar-year" class="nav nav-pills flex-column sticky-top" style="top: 80px">
             {% for year in pubs_by_year %}
-            <a class="nav-link d-block" href="#year-{{ year.name }}">{{ year.name }}</a>
+            <a class="nav-link" data-year-link="{{ year.name }}" href="#year-{{ year.name }}">{{ year.name }}</a>
             {% endfor %}
         </div>
     </div>
-
 </div>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    var buttons = document.querySelectorAll(".pub-filter-btn");
+    var yearSections = document.querySelectorAll(".pub-year-section");
+    var summaryEl = document.getElementById("pub-visible-summary");
+
+    function matchFilter(entry, filter) {
+        if (filter === "all") return true;
+        if (filter === "first") return entry.dataset.role === "first";
+        if (filter === "coauthor") return entry.dataset.role === "coauthor";
+        if (filter === "en") return entry.dataset.lang === "en";
+        if (filter === "zh") return entry.dataset.lang === "zh";
+        if (filter === "esi") return entry.dataset.esi === "true";
+        return true;
+    }
+
+    function applyFilter(filter) {
+        var totalVisible = 0;
+        yearSections.forEach(function (section) {
+            var entries = section.querySelectorAll(".pub-entry");
+            var visibleEntries = [];
+            entries.forEach(function (entry) {
+                if (matchFilter(entry, filter)) {
+                    entry.style.display = "";
+                    visibleEntries.push(entry);
+                } else {
+                    entry.style.display = "none";
+                }
+            });
+
+            visibleEntries.forEach(function (entry, idx) {
+                if (idx === visibleEntries.length - 1) {
+                    entry.classList.remove("border-bottom");
+                } else {
+                    entry.classList.add("border-bottom");
+                }
+            });
+
+            var year = section.dataset.year;
+            var navLink = document.querySelector('[data-year-link="' + year + '"]');
+            var countBadge = section.querySelector(".year-count-badge");
+            if (visibleEntries.length > 0) {
+                section.style.display = "";
+                if (navLink) navLink.classList.remove("d-none");
+                if (countBadge) countBadge.textContent = "（" + visibleEntries.length + " 篇）";
+                totalVisible += visibleEntries.length;
+            } else {
+                section.style.display = "none";
+                if (navLink) navLink.classList.add("d-none");
+            }
+        });
+
+        if (summaryEl) {
+            summaryEl.textContent = "当前显示 " + totalVisible + " 篇论文";
+        }
+    }
+
+    buttons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+            buttons.forEach(function (b) { b.classList.remove("active"); });
+            btn.classList.add("active");
+            applyFilter(btn.dataset.filter);
+        });
+    });
+});
+</script>

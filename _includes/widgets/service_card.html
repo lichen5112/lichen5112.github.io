@@ -1,0 +1,46 @@
+{% if site.data.profile.service %}
+<div id="service" class="my-3 bg-white shadow-sm rounded-xl anchor-section">
+    <h6 class="p-3 mb-0 border-bottom border-gray section-card-title">
+        <i class="fas fa-book-open"></i>学术兼职与期刊审稿
+    </h6>
+    <div class="px-3 px-md-4 py-3 small">
+        {% if site.data.profile.service.editorial %}
+        <div class="font-weight-bold text-dark mb-2">期刊编委</div>
+        <ul class="list-unstyled mb-3">
+            {% for ed in site.data.profile.service.editorial %}
+            <li class="media align-items-center mb-2">
+                {% if ed.cover %}
+                <div class="news-cover-wrap mr-3">
+                    <img
+                        src="{{ ed.cover | relative_url }}"
+                        alt="{{ ed.journal }} 期刊封面"
+                        class="news-cover-thumb zoomable-figure"
+                        data-caption="{{ ed.journal }}（期刊封面）"
+                        title="点击查看大图">
+                </div>
+                {% endif %}
+                <div class="media-body">
+                    <div class="d-flex flex-column flex-sm-row justify-content-between align-items-sm-baseline">
+                        <div>
+                            <span class="badge-acad badge-q1 mr-2">{{ ed.role }}</span>
+                            <em class="font-weight-bold text-dark">{{ ed.journal }}</em>
+                        </div>
+                        <div class="text-muted no-break mt-1 mt-sm-0">{{ ed.date }}</div>
+                    </div>
+                </div>
+            </li>
+            {% endfor %}
+        </ul>
+        {% endif %}
+
+        {% if site.data.profile.service.reviewers %}
+        <div class="font-weight-bold text-dark mb-2 pt-2 border-top border-gray">国际期刊审稿人</div>
+        <div>
+            {% for j in site.data.profile.service.reviewers %}
+            <span class="reviewer-journal-pill">{{ j }}</span>
+            {% endfor %}
+        </div>
+        {% endif %}
+    </div>
+</div>
+{% endif %}
