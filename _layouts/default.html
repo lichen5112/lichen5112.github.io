@@ -1,10 +1,21 @@
+{%- if page.lang == "en" -%}
+    {%- assign prof = site.data.profile_en -%}
+    {%- assign html_lang = "en" -%}
+    {%- assign modal_default = "Figure Preview" -%}
+    {%- assign close_label = "Close" -%}
+{%- else -%}
+    {%- assign prof = site.data.profile -%}
+    {%- assign html_lang = "zh-CN" -%}
+    {%- assign modal_default = "配图预览" -%}
+    {%- assign close_label = "关闭" -%}
+{%- endif -%}
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="{{ html_lang }}">
 <!-- Template: https://github.com/luost26/academic-homepage -->
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <title>{{ page.title }} - {{ site.data.profile.navbar_name }}</title>
+    <title>{{ page.title }} - {{ prof.navbar_name }}</title>
 
     <!-- Stylesheets -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.6.0/css/bootstrap.min.css" integrity="sha512-P5MgMn1jBN01asBgU0z60Qk4QxiXo86+wlFahKrsQf37c9cro517WzVSPPV1tDKzhku2iJ2FVgL67wG03SGnNA==" crossorigin="anonymous" />
@@ -28,8 +39,8 @@
         <div class="modal-dialog modal-dialog-centered modal-xl" role="document">
             <div class="modal-content border-0 shadow-lg rounded-xl overflow-hidden">
                 <div class="modal-header py-2 px-3 border-bottom border-gray bg-white">
-                    <div class="small font-weight-bold text-dark text-truncate pr-3" id="figureLightboxCaption">配图预览</div>
-                    <button type="button" class="close" data-dismiss="modal" aria-label="关闭">
+                    <div class="small font-weight-bold text-dark text-truncate pr-3" id="figureLightboxCaption">{{ modal_default }}</div>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="{{ close_label }}">
                         <span aria-hidden="true">&times;</span>
                     </button>
                 </div>

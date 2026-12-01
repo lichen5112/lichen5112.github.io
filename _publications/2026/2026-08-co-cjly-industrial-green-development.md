@@ -20,4 +20,19 @@ badges:
   style: badge-meta
 - text: 中文核心
   style: badge-meta
+badges_en:
+- text: CSSCI
+  style: badge-core
+- text: CSCD
+  style: badge-meta
+- text: Chinese Core
+  style: badge-meta
+title_en: Interactive Association Between Industrial Structure Optimization and Green Development in the Yangtze River Delta
+authors_en:
+- Wang D H
+- Qiao W F
+- Tang J
+- Li C
+pub_en: Resources and Environment in the Yangtze Basin
+pub_post_en: ', 2026, 35(01): 43–55.'
 ---

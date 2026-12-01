@@ -20,4 +20,19 @@ badges:
   style: badge-meta
 - text: 中文核心
   style: badge-meta
+badges_en:
+- text: EI
+  style: badge-q2
+- text: CSCD
+  style: badge-meta
+- text: Chinese Core
+  style: badge-meta
+title_en: Vegetation Dynamics and Optimal Driving Force Detection in Southwest China Based on the kNDVI Index
+authors_en:
+- Qiu H
+- Yu F
+- Li C
+- et al.
+pub_en: Environmental Science
+pub_post_en: ', 2025, 46(10): 6344–6355.'
 ---

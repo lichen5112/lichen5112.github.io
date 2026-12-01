@@ -20,4 +20,19 @@ cover_caption: 图4 云南省多维新型城镇化质量空间分布（资源开
 badges:
 - text: 中文核心
   style: badge-meta
+badges_en:
+- text: Chinese Core
+  style: badge-meta
+title_en: Spatiotemporal Evolution of New Urbanization Quality in Yunnan Province from the Perspective of the New Development Philosophy
+authors_en:
+- Li C
+- Wu Y M
+- Gao B P
+- Deng G Q
+- Zhu X L
+- Wu Y
+pub_en: Resource Development & Market
+pub_post_en: ', 2023, 39(08): 1012–1021.'
+cover_caption_en: Fig. 4 Spatial distribution of multidimensional new urbanization quality in Yunnan Province (Resource Development & Market, 2023)
+url: https://ztkb.cbpt.cnki.net/portal/journal/portal/client/paper/925fa850063c006b0fed6d498d54966a
 ---

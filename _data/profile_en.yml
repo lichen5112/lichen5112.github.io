@@ -1,0 +1,151 @@
+primary_name: "Chen Li"
+secondary_name: "李琛"
+navbar_name: "Chen Li"
+
+positions:
+- name: School of Geography, Nanjing Normal University
+- name: Ph.D. Candidate in Human Geography
+
+email: "lichen5112@qq.com"
+gscholar: "https://scholar.google.com/citations?user=DvN8ktgAAAAJ&hl=zh-CN"
+orcid: "0000-0002-4627-6841"
+# github: lichen5112
+
+research_interests:
+- Land Use Transition
+- Rural Multifunctionality Evolution
+- Urban–Rural Development & Land Use
+- Ecosystem Services & Ecological Security
+
+short_bio_text_justify: true
+short_bio: >-
+  <p>
+    I am currently a Ph.D. candidate in Human Geography at the <strong>School of Geography, Nanjing Normal University</strong>. My research focuses on <strong>land use transition</strong>, <strong>rural multifunctionality evolution</strong>, <strong>urban–rural development and land use</strong>, and <strong>ecosystem services and ecological security</strong>.
+  </p>
+  <p class="mb-0">
+    I have led graduate research innovation projects funded by Jiangsu Province and Yunnan Normal University, and participated in multiple projects supported by the National Natural Science Foundation of China (NSFC), the National Social Science Fund of China (NSSFC), and provincial key programs. I have published over 40 peer-reviewed articles (including 16 as first or corresponding author, with 2 ESI Highly Cited Papers) in journals such as <em>Habitat International</em>, <em>GIScience &amp; Remote Sensing</em>, <em>Journal of Cleaner Production</em>, <em>Chinese Geographical Science</em>, <em>Ecological Indicators</em>, <em>Geographical Research</em>, <em>Economic Geography</em>, and <em>Acta Ecologica Sinica</em>, along with 1 granted invention patent. I serve as an Advisory Board Member of <em>Ecological Indicators</em> and review for over 20 international journals.
+  </p>
+
+portrait_url: /assets/images/photos/cat_avatar.jpg
+portrait_caption: "A friendly cat on campus"
+
+education:
+- name: Nanjing Normal University
+  logo: /assets/images/badges/njnu.png
+  dept: School of Geography · Human Geography
+  position: Ph.D. Candidate
+  date: Sep. 2023 – Jul. 2027
+- name: Yunnan Normal University
+  logo: /assets/images/badges/ynnu.png
+  dept: Faculty of Geography · Human Geography
+  position: M.S.
+  date: Sep. 2020 – Jul. 2023
+- name: Yunnan University
+  logo: /assets/images/badges/ynu.png
+  dept: School of Earth Sciences · Human Geography and Urban–Rural Planning
+  position: B.S.
+  date: Sep. 2016 – Jul. 2020
+
+projects_pi:
+- title: Ecosystem Service Supply–Demand and Territorial Spatial Optimization in the Yangtze River Delta Urban Agglomeration
+  source: Postgraduate Research & Practice Innovation Program of Jiangsu Province
+  code: KYCX24_1818
+  role: PI (Completed)
+- title: Optimization of Ecological Security Patterns for Ecosystem Health Maintenance in National Ecological Barrier Areas—A Case Study of the Sichuan–Yunnan Ecological Barrier
+  source: Graduate Research Innovation Fund of Yunnan Normal University
+  code: YJSJJ22-B106
+  role: PI (Completed)
+
+projects_participated:
+- title: Feedback Mechanisms Between Land Use System Evolution and Rural Transformation in Developed Regions—A Case Study of Jiangsu Province
+  source: National Natural Science Foundation of China (NSFC)
+  code: "42671341"
+  role: Key Participant
+- title: Spatiotemporal Coupling Between Rural Multifunctionality Evolution and Land Use Transition—A Case Study of Jiangsu Province
+  source: National Natural Science Foundation of China (NSFC)
+  code: "42271264"
+  role: Key Participant
+- title: Coupling Mechanisms Between Gradient Resource Development and Rural Household Livelihoods in Mountainous Yunnan
+  source: National Natural Science Foundation of China (NSFC)
+  code: "41761037"
+  role: Participant
+- title: Risk Transmission Mechanisms and Collaborative Governance of the Water–Energy–Food–Ecology Nexus in the Lancang–Mekong River Basin
+  source: National Social Science Fund of China (Youth Project)
+  code: "26CGJ056"
+  role: Key Participant
+- title: Landscape Ecological Risk Assessment and Ecological Security Pattern Optimization in Ethnic Border Areas of Southwest China
+  source: National Social Science Fund of China (Youth Project)
+  code: "23CMZ045"
+  role: Key Participant
+- title: Eco-Environmental Effects and Spatial Optimization of Gradient Land Development Under Urbanization in Yunnan Province
+  source: Key Basic Research Project of Yunnan Provincial Science and Technology Department
+  code: "202401AS070037 (2024–2027)"
+  role: Key Participant
+- title: Promoting New-Type Urbanization in Yunnan's Modernization Process
+  source: Social Think Tank Project of Yunnan Philosophy and Social Science Planning Program
+  code: SHZK2021415
+  role: Key Participant
+
+patents:
+- title: Assessment Method, System, and Storage Medium Based on a Local and Tele-Coupling Coordination Model
+  inventors: Yingmei Wu, <strong>Chen Li</strong>, Binpin Gao, Yan Wu, Mengjiao Wang, Kejun Zheng, Chao Zhang
+  institution: Yunnan Normal University
+  date: "Apr. 2024"
+
+service:
+  editorial:
+  - journal: Ecological Indicators
+    role: Advisory Board Member
+    date: "Jan. 2022 – Present"
+    cover: /assets/images/journals/ecological_indicators.jpg
+  reviewers:
+  - name: Technological Forecasting and Social Change
+    cover: /assets/images/journals/tfsc.jpg
+  - name: Cities
+    cover: /assets/images/journals/cities.jpg
+  - name: Land Use Policy
+    cover: /assets/images/journals/land_use_policy.jpg
+  - name: Environmental Impact Assessment Review
+    cover: /assets/images/journals/eiar.jpg
+  - name: Journal of Cleaner Production
+    cover: /assets/images/journals/journal_of_cleaner_production.jpg
+  - name: Ecological Indicators
+    cover: /assets/images/journals/ecological_indicators.jpg
+  - name: Applied Geography
+    cover: /assets/images/journals/applied_geography.jpg
+  - name: Land Degradation & Development
+    cover: /assets/images/journals/land_degradation_development.jpg
+  - name: Journal of Environmental Management
+    cover: /assets/images/journals/jem.jpg
+  - name: Environmental Development
+    cover: /assets/images/journals/environmental_development.jpg
+  - name: Global Ecology and Conservation
+    cover: /assets/images/journals/gecco.jpg
+  - name: Geography and Sustainability
+    cover: /assets/images/journals/geography_and_sustainability.jpg
+  - name: Urban Forestry & Urban Greening
+    cover: /assets/images/journals/urban_forestry_urban_greening.jpg
+  - name: "Journal of Hydrology: Regional Studies"
+    cover: /assets/images/journals/joh_regional_studies.jpg
+  - name: International Review of Economics & Finance
+    cover: /assets/images/journals/iref.jpg
+  - name: Environmental and Sustainability Indicators
+    cover: /assets/images/journals/env_sustainability_indicators.jpg
+  - name: Marine Environmental Research
+    cover: /assets/images/journals/marine_environmental_research.jpg
+  - name: Applied Water Science
+    cover: /assets/images/journals/applied_water_science.jpg
+  - name: Journal for Nature Conservation
+    cover: /assets/images/journals/journal_nature_conservation.jpg
+  - name: Physics and Chemistry of the Earth, Parts A/B/C
+    cover: /assets/images/journals/physics_chemistry_earth.jpg
+  - name: Regional Studies in Marine Science
+    cover: /assets/images/journals/regional_studies_marine_science.jpg
+  - name: Ecological Frontiers (Acta Ecologica Sinica)
+    cover: /assets/images/journals/ecological_frontiers.jpg
+  - name: Environmental Challenges
+    cover: /assets/images/journals/environmental_challenges.jpg
+  - name: Waste Management Bulletin
+    cover: /assets/images/journals/waste_management_bulletin.jpg
+  - name: Dynamics of Rural Society Journal
+    cover: /assets/images/journals/dynamics_of_rural_society_journal.jpg

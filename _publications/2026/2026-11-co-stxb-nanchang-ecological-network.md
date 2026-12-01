@@ -19,4 +19,19 @@ badges:
   style: badge-meta
 - text: 中文核心
   style: badge-meta
+badges_en:
+- text: CSCD
+  style: badge-meta
+- text: Chinese Core
+  style: badge-meta
+title_en: Ecological Network Construction and Stability Simulation of the Greater Nanchang Metropolitan Area Under Multi-Development Scenarios
+authors_en:
+- Wei J W
+- Wu Y M
+- Yu H
+- Li C
+- Wang M J
+pub_en: Acta Ecologica Sinica
+pub_post_en: ', 2026, 46(19): 10381–10399.'
+url: https://www.ecologica.cn/stxb/article/abstract/stxb202508222187
 ---

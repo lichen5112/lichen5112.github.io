@@ -20,4 +20,10 @@ badges:
   style: badge-q2
 - text: JCR 2区
   style: badge-meta
+badges_en:
+- text: SCI · CAS Q2
+  style: badge-q2
+- text: JCR Q2
+  style: badge-meta
+url: https://doi.org/10.1007/s11769-026-1619-5
 ---

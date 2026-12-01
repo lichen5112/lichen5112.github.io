@@ -22,4 +22,21 @@ badges:
   style: badge-meta
 - text: 中文核心
   style: badge-meta
+badges_en:
+- text: CSSCI Extended
+  style: badge-core
+- text: CSCD
+  style: badge-meta
+- text: Chinese Core
+  style: badge-meta
+title_en: Mechanisms Influencing Ecosystem Health in the Guangdong–Hong Kong–Macao Greater Bay Area Integrating Multi-Source Data
+authors_en:
+- Gao B P
+- Wu Y M
+- Wu Y
+- Li C
+- Zheng K J
+- Wang M J
+pub_en: Areal Research and Development
+pub_post_en: ', 2024, 43(05): 145–151.'
 ---

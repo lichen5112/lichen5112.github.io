@@ -20,4 +20,20 @@ badges:
   style: badge-meta
 - text: 中文核心
   style: badge-meta
+badges_en:
+- text: CSSCI
+  style: badge-core
+- text: CSCD
+  style: badge-meta
+- text: Chinese Core
+  style: badge-meta
+title_en: 'Optimization of County-Level Ecological Conservation Redlines Based on Ecological Security Patterns: A Case Study of Jintan District, Changzhou'
+authors_en:
+- Yan H T
+- Qiao W F
+- Li Y M
+- Li C
+pub_en: Geographical Research
+pub_post_en: ', 2024, 43(08): 2141–2157.'
+url: https://www.dlyj.ac.cn/CN/Y2024/V43/I8/2141
 ---

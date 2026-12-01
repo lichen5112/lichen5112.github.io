@@ -24,4 +24,23 @@ badges:
   style: badge-meta
 - text: 中文核心
   style: badge-meta
+badges_en:
+- text: CSSCI
+  style: badge-core
+- text: CSCD
+  style: badge-meta
+- text: Chinese Core
+  style: badge-meta
+title_en: Local and Tele-coupling Coordination of Urbanization and Ecosystem Health in the Central Yunnan Urban Agglomeration
+authors_en:
+- Li C
+- Wu Y M
+- Gao B P
+- Wu Y
+- Wang M J
+- Zheng K J
+pub_en: Economic Geography
+pub_post_en: ', 2025, 45(04): 157–167.'
+cover_caption_en: Fig. 1 Conceptual framework of local and tele-coupling between urbanization and ecosystem health (Economic Geography, 2025)
+url: https://doi.org/10.15957/j.cnki.jjdl.2025.04.015
 ---

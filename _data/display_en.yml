@@ -1,0 +1,10 @@
+homepage:
+  show_experience: true
+  show_news: true
+  show_selected_publications: true
+  show_projects: true
+  show_service: true
+  num_news: 6
+
+footer_text: >-
+  Template based on <a href="https://github.com/luost26/academic-homepage" target="_blank" rel="noopener noreferrer"><i class="fas fa-pencil-ruler"></i> luost26/academic-homepage</a> · Code assisted by <strong>Gemini 4 Neon</strong> (Google Antigravity)

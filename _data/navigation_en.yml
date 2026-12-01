@@ -1,0 +1,25 @@
+pages:
+- name: About
+  url: /en/#about
+  anchor: about
+- name: Education
+  url: /en/#education
+  anchor: education
+- name: News
+  url: /en/#news
+  anchor: news
+- name: Selected
+  url: /en/#publications
+  anchor: publications
+- name: Projects
+  url: /en/#projects
+  anchor: projects
+- name: Service
+  url: /en/#service
+  anchor: service
+- name: Life
+  url: /en/daily
+  is_soft_page: true
+- name: All Papers
+  url: /en/publications
+  is_page: true

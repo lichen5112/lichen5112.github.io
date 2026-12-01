@@ -1,19 +1,28 @@
+{%- if page.lang == "en" -%}
+    {%- assign prof = site.data.profile_en -%}
+    {%- assign sec_title = 'About Me' -%}
+    {%- assign ri_label = 'Research Interests:' -%}
+{%- else -%}
+    {%- assign prof = site.data.profile -%}
+    {%- assign sec_title = '关于我' -%}
+    {%- assign ri_label = '研究方向：' -%}
+{%- endif -%}
 <div class="mt-3 d-md-none"></div>
 <div id="about" class="row anchor-section">
     <div class="col">
         <div class="card border-0 shadow-sm bg-white">
             <h6 class="p-3 mb-0 border-bottom border-gray section-card-title">
-                <i class="fas fa-user-graduate"></i>关于我
+                <i class="fas fa-user-graduate"></i>{{ sec_title }}
             </h6>
             <div class="card-body px-3 px-md-4 py-3">
-                <div class="text-profile-bio mt-0" {% if site.data.profile.short_bio_text_justify %}style="text-align: justify;"{% endif %}>
-                    {{ site.data.profile.short_bio }}
+                <div class="text-profile-bio mt-0" {% if prof.short_bio_text_justify %}style="text-align: justify;"{% endif %}>
+                    {{ prof.short_bio }}
                 </div>
 
-                {% if site.data.profile.research_interests %}
+                {% if prof.research_interests %}
                 <div class="mt-3 pt-2 border-top border-gray">
-                    <span class="small font-weight-bold text-muted mr-2">研究方向：</span>
-                    {% for tag in site.data.profile.research_interests %}
+                    <span class="small font-weight-bold text-muted mr-2">{{ ri_label }}</span>
+                    {% for tag in prof.research_interests %}
                     <span class="interest-pill">{{ tag }}</span>
                     {% endfor %}
                 </div>

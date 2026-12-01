@@ -1,40 +1,67 @@
+{%- if page.lang == "en" -%}
+    {%- assign prof = site.data.profile_en -%}
+    {%- assign sec_title = 'Research Projects' -%}
+    {%- assign pi_title = 'Principal Investigator' -%}
+    {%- assign part_title = 'Participated Research Projects' -%}
+    {%- assign pat_title = 'Invention Patent' -%}
+{%- else -%}
+    {%- assign prof = site.data.profile -%}
+    {%- assign sec_title = '科研项目' -%}
+    {%- assign pi_title = '主持项目' -%}
+    {%- assign part_title = '参与科研项目' -%}
+    {%- assign pat_title = '发明专利' -%}
+{%- endif -%}
 <div id="projects" class="my-3 bg-white shadow-sm rounded-xl anchor-section">
     <h6 class="p-3 mb-0 border-bottom border-gray section-card-title">
-        <i class="fas fa-project-diagram"></i>科研项目
+        <i class="fas fa-project-diagram"></i>{{ sec_title }}
     </h6>
     <div class="px-3 px-md-4 py-3 small">
-        {% if site.data.profile.projects_pi %}
-        <div class="font-weight-bold text-dark mb-2">主持项目</div>
+        {% if prof.projects_pi %}
+        <div class="font-weight-bold text-dark mb-2">{{ pi_title }}</div>
         <ul class="pl-3 mb-3">
-            {% for proj in site.data.profile.projects_pi %}
+            {% for proj in prof.projects_pi %}
             <li class="mb-2">
+                {% if page.lang == "en" %}
+                <span class="font-weight-bold text-dark">{{ proj.source }}</span>: "{{ proj.title }}"
+                <span class="text-muted">({{ proj.code }})</span>
+                {% else %}
                 <span class="font-weight-bold text-dark">{{ proj.source }}</span>：“{{ proj.title }}”
                 <span class="text-muted">（{{ proj.code }}）</span>
+                {% endif %}
                 <span class="badge-acad badge-q1 ml-1">{{ proj.role }}</span>
             </li>
             {% endfor %}
         </ul>
         {% endif %}
 
-        {% if site.data.profile.projects_participated %}
-        <div class="font-weight-bold text-dark mb-2 pt-2 border-top border-gray">参与科研项目</div>
+        {% if prof.projects_participated %}
+        <div class="font-weight-bold text-dark mb-2 pt-2 border-top border-gray">{{ part_title }}</div>
         <ul class="pl-3 mb-3">
-            {% for proj in site.data.profile.projects_participated %}
+            {% for proj in prof.projects_participated %}
             <li class="mb-2">
+                {% if page.lang == "en" %}
+                <span class="font-weight-bold text-dark">{{ proj.source }}</span>: "{{ proj.title }}"
+                <span class="text-muted">({{ proj.code }})</span>
+                {% else %}
                 <span class="font-weight-bold text-dark">{{ proj.source }}</span>：“{{ proj.title }}”
                 <span class="text-muted">（{{ proj.code }}）</span>
+                {% endif %}
                 <span class="badge-acad badge-meta ml-1">{{ proj.role }}</span>
             </li>
             {% endfor %}
         </ul>
         {% endif %}
 
-        {% if site.data.profile.patents %}
-        <div class="font-weight-bold text-dark mb-2 pt-2 border-top border-gray">发明专利</div>
+        {% if prof.patents %}
+        <div class="font-weight-bold text-dark mb-2 pt-2 border-top border-gray">{{ pat_title }}</div>
         <ul class="pl-3 mb-0">
-            {% for pat in site.data.profile.patents %}
+            {% for pat in prof.patents %}
             <li class="mb-1">
+                {% if page.lang == "en" %}
+                <span class="font-weight-bold text-dark">{{ pat.title }}</span>. {{ pat.inventors }}. {{ pat.institution }}, <span class="text-muted">{{ pat.date }}</span>.
+                {% else %}
                 <span class="font-weight-bold text-dark">《{{ pat.title }}》</span>，{{ pat.inventors }}，{{ pat.institution }}，<span class="text-muted">{{ pat.date }}</span>
+                {% endif %}
             </li>
             {% endfor %}
         </ul>

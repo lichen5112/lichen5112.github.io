@@ -18,4 +18,18 @@ badges:
   style: badge-meta
 - text: 中文核心
   style: badge-meta
+badges_en:
+- text: CSCD
+  style: badge-meta
+- text: Chinese Core
+  style: badge-meta
+title_en: 'Ecological Zoning of Plateau Lake Basins Based on Risk and Quality: A Case Study of the Dianchi Lake Basin'
+authors_en:
+- Wu Y
+- Wu Y M
+- Li C
+- et al.
+pub_en: Acta Ecologica Sinica
+pub_post_en: ', 2024, 44(03): 1052–1066.'
+url: https://www.ecologica.cn/stxb/article/abstract/stxb202207061928
 ---

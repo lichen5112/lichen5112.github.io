@@ -18,4 +18,18 @@ badges:
   style: badge-meta
 - text: 中文核心
   style: badge-meta
+badges_en:
+- text: CSCD
+  style: badge-meta
+- text: Chinese Core
+  style: badge-meta
+title_en: Spatiotemporal Evolution and Multi-Scenario Simulation of Land Use and Habitat Quality in the Central Yunnan Plateau-Mountain Urban Agglomeration
+authors_en:
+- Yu H
+- Wu Y M
+- Li C
+- et al.
+pub_en: Chinese Journal of Applied Ecology
+pub_post_en: ', 2024, 35(10): 2842–2852.'
+url: https://www.cjae.net/CN/Y2024/V35/I10/2842
 ---

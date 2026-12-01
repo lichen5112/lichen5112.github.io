@@ -1,4 +1,23 @@
 {% assign item = include.item %}
+{%- if page.lang == "en" -%}
+    {%- assign disp_title = item.title_en | default: item.title -%}
+    {%- assign disp_authors = item.authors_en | default: item.authors -%}
+    {%- assign disp_pub = item.pub_en | default: item.pub -%}
+    {%- assign disp_pub_post = item.pub_post_en | default: item.pub_post -%}
+    {%- assign disp_badges = item.badges_en | default: item.badges -%}
+    {%- assign disp_caption = item.cover_caption_en | default: item.cover_caption | default: disp_title -%}
+    {%- assign zoom_tip = 'Click to enlarge figure' -%}
+    {%- assign paper_link_txt = 'Paper' -%}
+{%- else -%}
+    {%- assign disp_title = item.title -%}
+    {%- assign disp_authors = item.authors -%}
+    {%- assign disp_pub = item.pub -%}
+    {%- assign disp_pub_post = item.pub_post -%}
+    {%- assign disp_badges = item.badges -%}
+    {%- assign disp_caption = item.cover_caption | default: disp_title -%}
+    {%- assign zoom_tip = '点击放大查看配图' -%}
+    {%- assign paper_link_txt = '原文链接' -%}
+{%- endif -%}
 <div class="pub-entry {% unless include.hide_bottom_border %}border-bottom{% endunless %} border-gray"
      data-role="{{ item.role | default: 'coauthor' }}"
      data-lang="{{ item.lang | default: 'en' }}"
@@ -9,32 +28,45 @@
             <div class="pub-cover-box">
                 <img
                     src="{{ item.cover | relative_url }}"
-                    alt="{{ item.title }}"
+                    alt="{{ disp_title }}"
                     class="pub-cover-img zoomable-figure"
-                    data-caption="{{ item.cover_caption | default: item.title }}"
+                    data-caption="{{ disp_caption }}"
                     loading="lazy"
-                    title="点击放大查看配图">
+                    title="{{ zoom_tip }}">
             </div>
         </div>
         <div class="col-12 col-md-8 col-lg-9 px-3 pb-3 pt-1 py-md-3 pr-md-4 pl-md-1">
         {% else %}
         <div class="col-12 px-3 px-md-4 py-3">
         {% endif %}
-            <div class="pub-title mb-1">{{ item.title }}</div>
-            <div class="pub-authors mb-1">{% include widgets/author_list.html authors=item.authors %}</div>
-            <div class="pub-venue">
-                {% if item.lang == "zh" %}
-                    《{{ item.pub }}》{{ item.pub_post }}
+            <div class="pub-title mb-1">
+                {% if item.url %}
+                <a class="pub-title-link" href="{{ item.url }}" target="_blank" rel="noopener noreferrer">{{ disp_title }}</a>
                 {% else %}
-                    <em>{{ item.pub }}</em>{{ item.pub_post }}
+                {{ disp_title }}
+                {% endif %}
+            </div>
+            <div class="pub-authors mb-1">{% include widgets/author_list.html authors=disp_authors %}</div>
+            <div class="pub-venue">
+                {% if page.lang == "en" %}
+                    <em>{{ disp_pub }}</em>{{ disp_pub_post }}{% if item.lang == "zh" %} <span class="text-muted">(in Chinese)</span>{% endif %}
+                {% elsif item.lang == "zh" %}
+                    《{{ disp_pub }}》{{ disp_pub_post }}
+                {% else %}
+                    <em>{{ disp_pub }}</em>{{ disp_pub_post }}
                 {% endif %}
             </div>
 
-            {% if item.badges %}
+            {% if disp_badges or item.url %}
             <div class="pub-badges">
-                {% for badge in item.badges %}
+                {% for badge in disp_badges %}
                 <span class="badge-acad {{ badge.style | default: 'badge-meta' }}">{{ badge.text }}</span>
                 {% endfor %}
+                {% if item.url %}
+                <a class="badge-acad badge-link" href="{{ item.url }}" target="_blank" rel="noopener noreferrer">
+                    <i class="fas fa-external-link-alt mr-1" style="font-size: 0.65rem;"></i>{{ paper_link_txt }}
+                </a>
+                {% endif %}
             </div>
             {% endif %}
 

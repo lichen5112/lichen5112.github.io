@@ -17,4 +17,16 @@ authors:
 badges:
 - text: 中文核心
   style: badge-meta
+badges_en:
+- text: Chinese Core
+  style: badge-meta
+title_en: Spatial Distribution Characteristics and Influencing Factors of Medical Institutions in Main Urban Kunming
+authors_en:
+- Li Chan
+- Wu Y M
+- Gao B P
+- Zheng K J
+- Li C
+pub_en: Medicine and Society
+pub_post_en: ', 2022, 35(04): 64–68+94.'
 ---

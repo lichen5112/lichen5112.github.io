@@ -5,4 +5,7 @@ journal: 地理学报
 tag: 合作发表 · CSSCI / CSCD
 tag_style: badge-core
 cover: /assets/images/journals/acta_geographica_sinica.jpg
+journal_en: Acta Geographica Sinica
+tag_en: Co-authored · CSSCI / CSCD
+title_en: In collaboration with Shuxuan Zhong, Prof. Weifeng Qiao, et al., published a paper in <em>Acta Geographica Sinica</em> analyzing territorial spatial game processes and driving mechanisms in Jiangsu Province from a major function-oriented zoning perspective.
 ---

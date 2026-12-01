@@ -22,4 +22,21 @@ badges:
   style: badge-meta
 - text: 中文核心
   style: badge-meta
+badges_en:
+- text: CSSCI
+  style: badge-core
+- text: CSCD
+  style: badge-meta
+- text: Chinese Core
+  style: badge-meta
+title_en: Spatiotemporal Evolution of PM2.5 Population Exposure Risk and Correlation with Landscape Patterns in Southwest China
+authors_en:
+- Li C
+- Wu Y M
+- Gao B P
+- Qian J
+pub_en: Resources and Environment in the Yangtze Basin
+pub_post_en: ', 2022, 31(09): 2035–2047.'
+cover_caption_en: Fig. 6 Spatial trend types of PM2.5 population exposure risk in Southwest China, 2000–2020 (Resources and Environment in the Yangtze Basin, 2022)
+url: https://yangtzebasin.whlib.ac.cn/CN/10.11870/cjlyzyyhj202209015
 ---

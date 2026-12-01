@@ -1,22 +1,41 @@
-{% if site.data.profile.service %}
+{%- if page.lang == "en" -%}
+    {%- assign prof = site.data.profile_en -%}
+    {%- assign sec_title = 'Academic Service' -%}
+    {%- assign ed_title = 'Editorial Board' -%}
+    {%- assign rev_title = 'Journal Reviewer' -%}
+    {%- assign prev_label = 'Previous page' -%}
+    {%- assign next_label = 'Next page' -%}
+    {%- assign cover_suffix = ' (Journal Cover)' -%}
+    {%- assign zoom_tip = 'Click to enlarge' -%}
+{%- else -%}
+    {%- assign prof = site.data.profile -%}
+    {%- assign sec_title = '学术兼职与期刊审稿' -%}
+    {%- assign ed_title = '期刊编委' -%}
+    {%- assign rev_title = '国际期刊审稿人' -%}
+    {%- assign prev_label = '上一页' -%}
+    {%- assign next_label = '下一页' -%}
+    {%- assign cover_suffix = '（期刊封面）' -%}
+    {%- assign zoom_tip = '点击查看大图' -%}
+{%- endif -%}
+{% if prof.service %}
 <div id="service" class="my-3 bg-white shadow-sm rounded-xl anchor-section">
     <h6 class="p-3 mb-0 border-bottom border-gray section-card-title">
-        <i class="fas fa-book-open"></i>学术兼职与期刊审稿
+        <i class="fas fa-book-open"></i>{{ sec_title }}
     </h6>
     <div class="px-3 px-md-4 py-3 small">
-        {% if site.data.profile.service.editorial %}
-        <div class="font-weight-bold text-dark mb-2">期刊编委</div>
+        {% if prof.service.editorial %}
+        <div class="font-weight-bold text-dark mb-2">{{ ed_title }}</div>
         <ul class="list-unstyled mb-3">
-            {% for ed in site.data.profile.service.editorial %}
+            {% for ed in prof.service.editorial %}
             <li class="media align-items-center mb-2">
                 {% if ed.cover %}
                 <div class="news-cover-wrap mr-3">
                     <img
                         src="{{ ed.cover | relative_url }}"
-                        alt="{{ ed.journal }} 期刊封面"
+                        alt="{{ ed.journal }}"
                         class="news-cover-thumb zoomable-figure"
-                        data-caption="{{ ed.journal }}（期刊封面）"
-                        title="点击查看大图">
+                        data-caption="{{ ed.journal }}{{ cover_suffix }}"
+                        title="{{ zoom_tip }}">
                 </div>
                 {% endif %}
                 <div class="media-body">
@@ -33,12 +52,36 @@
         </ul>
         {% endif %}
 
-        {% if site.data.profile.service.reviewers %}
-        <div class="font-weight-bold text-dark mb-2 pt-2 border-top border-gray">国际期刊审稿人</div>
-        <div>
-            {% for j in site.data.profile.service.reviewers %}
-            <span class="reviewer-journal-pill">{{ j }}</span>
-            {% endfor %}
+        {% if prof.service.reviewers %}
+        <div class="reviewer-pager-wrap pt-2 border-top border-gray" data-page-size="6">
+            <div class="d-flex flex-wrap justify-content-between align-items-center mb-2">
+                <div class="font-weight-bold text-dark mb-1 mb-sm-0">{{ rev_title }}</div>
+                <div class="reviewer-pager-controls" role="navigation" aria-label="{{ rev_title }}">
+                    <button type="button" class="reviewer-page-btn reviewer-prev" aria-label="{{ prev_label }}" title="{{ prev_label }}" disabled>
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <span class="reviewer-page-nums"></span>
+                    <button type="button" class="reviewer-page-btn reviewer-next" aria-label="{{ next_label }}" title="{{ next_label }}">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="reviewer-cover-grid">
+                {% for j in prof.service.reviewers %}
+                <div class="reviewer-cover-item{% if forloop.index > 6 %} d-none{% endif %}">
+                    {% if j.cover %}
+                    <img
+                        src="{{ j.cover | relative_url }}"
+                        alt="{{ j.name }}"
+                        class="reviewer-cover-img zoomable-figure"
+                        data-caption="{{ j.name }}{{ cover_suffix }}"
+                        loading="lazy"
+                        title="{{ zoom_tip }}">
+                    {% endif %}
+                    <div class="reviewer-cover-name">{{ j.name }}</div>
+                </div>
+                {% endfor %}
+            </div>
         </div>
         {% endif %}
     </div>

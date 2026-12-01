@@ -24,4 +24,23 @@ badges:
   style: badge-meta
 - text: 中文核心
   style: badge-meta
+badges_en:
+- text: Corresponding Author
+  style: badge-special
+- text: CSCD
+  style: badge-meta
+- text: Chinese Core
+  style: badge-meta
+title_en: 'Construction of Ecological Security Pattern of Plateau Lake Cities: A Case Study of Dali City'
+authors_en:
+- Wu Y M
+- Li C#
+- Gao B P
+- Wang M J
+- Wu Y
+- Zheng K J
+pub_en: Acta Ecologica Sinica
+pub_post_en: ', 2023, 43(19): 8153–8166.'
+cover_caption_en: Fig. 6 Current density and optimization zoning of ecological security pattern in Dali City (Acta Ecologica Sinica, 2023)
+url: https://kns.cnki.net/kcms/detail/11.2031.Q.20230515.0949.003.html
 ---

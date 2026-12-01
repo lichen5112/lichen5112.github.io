@@ -21,4 +21,20 @@ badges:
   style: badge-meta
 - text: 中文核心
   style: badge-meta
+badges_en:
+- text: CSCD
+  style: badge-meta
+- text: Chinese Core
+  style: badge-meta
+title_en: Dynamic simulation of landscape ecological risk in mountain towns based on PLUS model
+authors_en:
+- Li C
+- Gao B P
+- Wu Y M
+- Zheng K J
+- Wu Y
+pub_en: Journal of Zhejiang A&F University
+pub_post_en: ', 2022, 39(01): 84–94.'
+cover_caption_en: Fig. 4 Spatial distribution of landscape ecological risk levels under multi-scenarios in 2030 (Journal of Zhejiang A&F University, 2022)
+url: https://doi.org/10.11833/j.issn.2095-0756.20210237
 ---

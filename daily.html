@@ -2,6 +2,8 @@
 layout: default
 title: 日常的我
 navbar_title: 日常的我
+lang: zh
+alt_url: /en/daily
 ---
 
 <div class="row">
@@ -90,7 +92,7 @@ navbar_title: 日常的我
             </div>
         </div>
 
-        <!-- 喜欢的 xxx -->
+        <!-- 喜欢的日常与好物 -->
         <div id="favorites" class="card border-0 shadow-sm bg-white mb-3 anchor-section">
             <h6 class="p-3 mb-0 border-bottom border-gray section-card-title">
                 <i class="fas fa-heart"></i>喜欢的日常与好物
@@ -98,11 +100,31 @@ navbar_title: 日常的我
             <div class="card-body px-3 px-md-4 py-3">
                 <div class="row">
                     {% for fav in site.data.daily.favorites %}
-                    <div class="col-12 col-md-4 mb-2 mb-md-0">
+                    <div class="{% if fav.ai_ranking %}col-12 mb-3{% elsif fav.quotes %}col-12 col-md-7 mb-2 mb-md-0{% else %}col-12 col-md-5 mb-3 mb-md-0{% endif %}">
                         <div class="fav-box h-100">
                             <div class="fav-cat mb-1">{{ fav.category }}</div>
-                            <div class="font-weight-bold text-dark small mb-1">{{ fav.title }}</div>
-                            <div class="small text-muted">{{ fav.note }}</div>
+                            <div class="font-weight-bold text-dark small mb-2">{{ fav.title }}</div>
+                            {% if fav.note %}
+                            <div class="small text-muted {% if fav.ai_ranking %}mb-2{% endif %}">{{ fav.note }}</div>
+                            {% endif %}
+                            {% if fav.ai_ranking %}
+                            <div class="ai-rank-row">
+                                {% for ai in fav.ai_ranking %}
+                                <span class="ai-rank-pill">
+                                    <img src="{{ ai.icon | relative_url }}" alt="{{ ai.name }}" class="ai-rank-icon">
+                                    <span>{{ ai.name }}</span>
+                                </span>
+                                {% unless forloop.last %}<span class="ai-rank-sep">&gt;</span>{% endunless %}
+                                {% endfor %}
+                            </div>
+                            {% endif %}
+                            {% if fav.quotes %}
+                            <ul class="list-unstyled mb-0 fav-quote-list">
+                                {% for q in fav.quotes %}
+                                <li class="fav-quote-line">{{ q }}</li>
+                                {% endfor %}
+                            </ul>
+                            {% endif %}
                         </div>
                     </div>
                     {% endfor %}

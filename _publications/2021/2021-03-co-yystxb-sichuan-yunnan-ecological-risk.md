@@ -21,4 +21,21 @@ badges:
   style: badge-meta
 - text: 中文核心
   style: badge-meta
+badges_en:
+- text: F5000
+  style: badge-special
+- text: CSCD
+  style: badge-meta
+- text: Chinese Core
+  style: badge-meta
+title_en: Assessment and Influencing Factors of Landscape Ecological Risk in the Sichuan–Yunnan Ecological Barrier Area
+authors_en:
+- Gao B P
+- Li C
+- Wu Y M
+- Zheng K J
+- Wu Y
+pub_en: Chinese Journal of Applied Ecology
+pub_post_en: ', 2021, 32(05): 1603–1613.'
+url: https://www.cjae.net/CN/10.13287/j.1001-9332.202105.018
 ---

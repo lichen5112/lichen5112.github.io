@@ -23,7 +23,7 @@ short_bio: >-
     现为<strong>南京师范大学地理科学学院</strong>人文地理学在读博士研究生。主要关注<strong>土地利用转型</strong>、<strong>乡村地域多功能演化</strong>、<strong>城乡发展与土地利用</strong>以及<strong>生态系统服务与生态安全</strong>等研究方向。
   </p>
   <p class="mb-0">
-    主持江苏省研究生科研创新计划及云南师范大学研究生科研创新基金项目，参与多项国家自然科学基金、国家社会科学基金及省级重点科研项目。在 <em>Habitat International</em>、<em>GIScience &amp; Remote Sensing</em>、<em>Journal of Cleaner Production</em>、<em>Chinese Geographical Science</em>、<em>Ecological Indicators</em> 以及《地理研究》《经济地理》《生态学报》《长江流域资源与环境》等国内外学术期刊发表论文 40 余篇（其中第一/通讯作者论文 16 篇，2 篇 SCI 论文入选 ESI 高被引论文），获授权发明专利 1 项；担任国际期刊 <em>Ecological Indicators</em> Advisory Board Member 及十余本国际期刊审稿人。
+    主持江苏省研究生科研创新计划及云南师范大学研究生科研创新基金项目，参与多项国家自然科学基金、国家社会科学基金及省级重点科研项目。在 <em>Habitat International</em>、<em>GIScience &amp; Remote Sensing</em>、<em>Journal of Cleaner Production</em>、<em>Chinese Geographical Science</em>、<em>Ecological Indicators</em> 以及《地理研究》《经济地理》《生态学报》《长江流域资源与环境》等国内外学术期刊发表论文 40 余篇（其中第一/通讯作者论文 16 篇，2 篇 SCI 论文入选 ESI 高被引论文），获授权发明专利 1 项；担任国际期刊 <em>Ecological Indicators</em> Advisory Board Member 及二十余本国际期刊审稿人。
   </p>
 
 portrait_url: /assets/images/photos/cat_avatar.jpg
@@ -99,14 +99,53 @@ service:
     date: "2022.01 – 至今"
     cover: /assets/images/journals/ecological_indicators.jpg
   reviewers:
-  - Technological Forecasting and Social Change
-  - Cities
-  - Land Use Policy
-  - Environmental Impact Assessment Review
-  - Journal of Cleaner Production
-  - Ecological Indicators
-  - Applied Geography
-  - Land Degradation & Development
-  - Journal of Environmental Management
-  - Environmental Development
-  - Global Ecology and Conservation
+  - name: Technological Forecasting and Social Change
+    cover: /assets/images/journals/tfsc.jpg
+  - name: Cities
+    cover: /assets/images/journals/cities.jpg
+  - name: Land Use Policy
+    cover: /assets/images/journals/land_use_policy.jpg
+  - name: Environmental Impact Assessment Review
+    cover: /assets/images/journals/eiar.jpg
+  - name: Journal of Cleaner Production
+    cover: /assets/images/journals/journal_of_cleaner_production.jpg
+  - name: Ecological Indicators
+    cover: /assets/images/journals/ecological_indicators.jpg
+  - name: Applied Geography
+    cover: /assets/images/journals/applied_geography.jpg
+  - name: Land Degradation & Development
+    cover: /assets/images/journals/land_degradation_development.jpg
+  - name: Journal of Environmental Management
+    cover: /assets/images/journals/jem.jpg
+  - name: Environmental Development
+    cover: /assets/images/journals/environmental_development.jpg
+  - name: Global Ecology and Conservation
+    cover: /assets/images/journals/gecco.jpg
+  - name: Geography and Sustainability
+    cover: /assets/images/journals/geography_and_sustainability.jpg
+  - name: Urban Forestry & Urban Greening
+    cover: /assets/images/journals/urban_forestry_urban_greening.jpg
+  - name: "Journal of Hydrology: Regional Studies"
+    cover: /assets/images/journals/joh_regional_studies.jpg
+  - name: International Review of Economics & Finance
+    cover: /assets/images/journals/iref.jpg
+  - name: Environmental and Sustainability Indicators
+    cover: /assets/images/journals/env_sustainability_indicators.jpg
+  - name: Marine Environmental Research
+    cover: /assets/images/journals/marine_environmental_research.jpg
+  - name: Applied Water Science
+    cover: /assets/images/journals/applied_water_science.jpg
+  - name: Journal for Nature Conservation
+    cover: /assets/images/journals/journal_nature_conservation.jpg
+  - name: Physics and Chemistry of the Earth, Parts A/B/C
+    cover: /assets/images/journals/physics_chemistry_earth.jpg
+  - name: Regional Studies in Marine Science
+    cover: /assets/images/journals/regional_studies_marine_science.jpg
+  - name: Ecological Frontiers (Acta Ecologica Sinica)
+    cover: /assets/images/journals/ecological_frontiers.jpg
+  - name: Environmental Challenges
+    cover: /assets/images/journals/environmental_challenges.jpg
+  - name: Waste Management Bulletin
+    cover: /assets/images/journals/waste_management_bulletin.jpg
+  - name: Dynamics of Rural Society Journal
+    cover: /assets/images/journals/dynamics_of_rural_society_journal.jpg

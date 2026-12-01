@@ -24,4 +24,23 @@ badges:
   style: badge-meta
 - text: 中文核心
   style: badge-meta
+badges_en:
+- text: CSSCI
+  style: badge-core
+- text: CSCD
+  style: badge-meta
+- text: Chinese Core
+  style: badge-meta
+title_en: 'Spatial Differentiation and Driving Factors of Rural Settlement in Plateau Lake: A Case Study of the Area Around the Erhai'
+authors_en:
+- Li C
+- Wu Y M
+- Gao B P
+- Wu Y
+- Zheng K J
+- Li Chan
+pub_en: Economic Geography
+pub_post_en: ', 2022, 42(04): 220–229.'
+cover_caption_en: Fig. 1 Spatial distribution of rural settlement patches, density, and Voronoi diagrams around Erhai Lake (Economic Geography, 2022)
+url: https://doi.org/10.15957/j.cnki.jjdl.2022.04.024
 ---

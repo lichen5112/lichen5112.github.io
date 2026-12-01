@@ -1,15 +1,22 @@
-{% if site.data.profile.education %}
+{%- if page.lang == "en" -%}
+    {%- assign prof = site.data.profile_en -%}
+    {%- assign sec_title = 'Education' -%}
+{%- else -%}
+    {%- assign prof = site.data.profile -%}
+    {%- assign sec_title = '教育背景' -%}
+{%- endif -%}
+{% if prof.education %}
 <div id="education" class="my-3 bg-white shadow-sm rounded-xl anchor-section">
     <h6 class="p-3 mb-0 border-bottom border-gray section-card-title">
-        <i class="fas fa-graduation-cap"></i>教育背景
+        <i class="fas fa-graduation-cap"></i>{{ sec_title }}
     </h6>
     <div class="px-3 px-md-4 py-3">
         <ul class="list-unstyled mb-0">
-            {% for item in site.data.profile.education %}
+            {% for item in prof.education %}
             <li class="media align-items-center {% unless forloop.last %}mb-3 pb-3 border-bottom border-gray{% endunless %}">
                 {% if item.logo %}
                 <div class="edu-logo-wrap mr-3">
-                    <img src="{{ item.logo | relative_url }}" alt="{{ item.name }}校徽" class="edu-logo-img">
+                    <img src="{{ item.logo | relative_url }}" alt="{{ item.name }}" class="edu-logo-img">
                 </div>
                 {% else %}
                 <div class="edu-dot"></div>

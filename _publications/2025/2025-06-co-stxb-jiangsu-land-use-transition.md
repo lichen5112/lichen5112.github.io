@@ -18,4 +18,18 @@ badges:
   style: badge-meta
 - text: 中文核心
   style: badge-meta
+badges_en:
+- text: CSCD
+  style: badge-meta
+- text: Chinese Core
+  style: badge-meta
+title_en: Land Use Transition and Eco-Environmental Responses in Jiangsu Province Based on a Structure–Function–Stress Framework
+authors_en:
+- Yang C H
+- Qiao W F
+- Li C
+- Cheng J J
+pub_en: Acta Ecologica Sinica
+pub_post_en: ', 2025, 45(05): 2311–2325.'
+url: https://www.ecologica.cn/stxb/article/abstract/stxb202404180867
 ---

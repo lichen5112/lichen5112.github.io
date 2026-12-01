@@ -21,4 +21,20 @@ badges:
   style: badge-meta
 - text: 中文核心
   style: badge-meta
+badges_en:
+- text: CSCD
+  style: badge-meta
+- text: Chinese Core
+  style: badge-meta
+title_en: Research on the spatial differentiation of crime quantity and harm degree in new urban districts
+authors_en:
+- Li C
+- Wu Y M
+- Gao B P
+- Zheng K J
+- Wu Y
+pub_en: Journal of Zhejiang University (Science Edition)
+pub_post_en: ', 2022, 49(02): 219–228.'
+cover_caption_en: Fig. 4 Spatial distribution of crime quantity and harm degree hotspots in Chenggong District, 2015–2019 (Journal of Zhejiang University (Science Edition), 2022)
+url: https://doi.org/10.3785/j.issn.1008-9497.2022.02.011
 ---
