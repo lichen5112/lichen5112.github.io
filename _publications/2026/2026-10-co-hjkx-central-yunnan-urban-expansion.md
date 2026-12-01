@@ -20,4 +20,19 @@ badges:
   style: badge-meta
 - text: 中文核心
   style: badge-meta
+badges_en:
+- text: EI
+  style: badge-q2
+- text: CSCD
+  style: badge-meta
+- text: Chinese Core
+  style: badge-meta
+title_en: Impact of Dynamic Urban Expansion on Ecosystem Health in the Central Yunnan Urban Agglomeration
+authors_en:
+- Gao B P
+- Wu Y M
+- Li C
+- et al.
+pub_en: Environmental Science
+pub_post_en: ', 2026, 47(01): 506–516.'
 ---

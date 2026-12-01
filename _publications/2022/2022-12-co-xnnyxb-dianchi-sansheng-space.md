@@ -21,4 +21,20 @@ badges:
   style: badge-meta
 - text: 中文核心
   style: badge-meta
+badges_en:
+- text: CSCD
+  style: badge-meta
+- text: Chinese Core
+  style: badge-meta
+title_en: 'Eco-Environmental Effects and Influencing Factors of Plateau Lake Basins Based on Production–Living–Ecological Space Evolution: A Case Study of the Dianchi Basin'
+authors_en:
+- Wu Y
+- Wu Y M
+- Chen Y J
+- Li C
+- Gao B P
+- Zheng K J
+- Li Chan
+pub_en: Southwest China Journal of Agricultural Sciences
+pub_post_en: ', 2022, 35(10): 2265–2275.'
 ---

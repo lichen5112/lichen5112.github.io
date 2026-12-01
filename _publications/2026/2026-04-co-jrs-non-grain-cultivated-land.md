@@ -19,4 +19,10 @@ badges:
   style: badge-q1
 - text: JCR 1区
   style: badge-meta
+badges_en:
+- text: SSCI · CAS Q1 TOP
+  style: badge-q1
+- text: JCR Q1
+  style: badge-meta
+url: https://doi.org/10.1016/j.jrurstud.2026.104188
 ---

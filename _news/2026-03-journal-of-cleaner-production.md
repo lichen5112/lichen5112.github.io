@@ -5,4 +5,7 @@ journal: Journal of Cleaner Production
 tag: 合作发表 · SCI 中科院1区 TOP
 tag_style: badge-q1
 cover: /assets/images/journals/journal_of_cleaner_production.jpg
+journal_en: Journal of Cleaner Production
+tag_en: Co-authored · SCI CAS Q1 TOP
+title_en: In collaboration with Jiawei Wei, Chunchen Tao, et al., published a paper in <em>Journal of Cleaner Production</em> integrating ecosystem services and avian biodiversity to construct ecological security patterns in the Central Yunnan Urban Agglomeration.
 ---

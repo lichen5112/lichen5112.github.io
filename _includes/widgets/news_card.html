@@ -1,31 +1,49 @@
 {% assign recent_news = site.news | sort: "date" | reverse | slice: 0, include.limit -%}
+{%- if page.lang == "en" -%}
+    {%- assign sec_title = 'Academic News' -%}
+    {%- assign cover_suffix = ' (Journal Cover)' -%}
+    {%- assign zoom_tip = 'Click to enlarge' -%}
+{%- else -%}
+    {%- assign sec_title = '学术动态与研究进展' -%}
+    {%- assign cover_suffix = '（期刊封面）' -%}
+    {%- assign zoom_tip = '点击查看大图' -%}
+{%- endif -%}
 
 <div id="news" class="my-3 bg-white shadow-sm rounded-xl anchor-section">
     <h6 class="p-3 mb-0 border-bottom border-gray d-flex justify-content-between align-items-center section-card-title">
-        <span><i class="fas fa-rss"></i>学术动态与研究进展</span>
+        <span><i class="fas fa-rss"></i>{{ sec_title }}</span>
         <span class="small font-weight-normal text-muted">2026</span>
     </h6>
     <div class="px-3 px-md-4 py-2">
         {% for item in recent_news %}
+        {%- if page.lang == "en" -%}
+            {%- assign item_journal = item.journal_en | default: item.journal -%}
+            {%- assign item_tag = item.tag_en | default: item.tag -%}
+            {%- assign item_title = item.title_en | default: item.title -%}
+        {%- else -%}
+            {%- assign item_journal = item.journal -%}
+            {%- assign item_tag = item.tag -%}
+            {%- assign item_title = item.title -%}
+        {%- endif -%}
         <div class="media align-items-center py-2 {% unless forloop.first %}border-top border-gray{% endunless %}">
             {% if item.cover %}
             <div class="news-cover-wrap mr-3">
                 <img
                     src="{{ item.cover | relative_url }}"
-                    alt="{{ item.journal | default: '期刊封面' }}"
+                    alt="{{ item_journal }}"
                     class="news-cover-thumb zoomable-figure"
-                    data-caption="{{ item.journal }}（期刊封面）"
-                    title="点击查看大图">
+                    data-caption="{{ item_journal }}{{ cover_suffix }}"
+                    title="{{ zoom_tip }}">
             </div>
             {% endif %}
             <div class="media-body small">
                 <div class="d-flex flex-wrap align-items-center mb-1">
                     <span class="badge-acad badge-q1 mr-2">{{ item.date | date: "%Y" }}</span>
-                    {% if item.tag %}
-                    <span class="badge-acad {{ item.tag_style | default: 'badge-meta' }} mr-2">{{ item.tag }}</span>
+                    {% if item_tag %}
+                    <span class="badge-acad {{ item.tag_style | default: 'badge-meta' }} mr-2">{{ item_tag }}</span>
                     {% endif %}
                 </div>
-                <div class="news-text">{{ item.title }}</div>
+                <div class="news-text">{{ item_title }}</div>
             </div>
         </div>
         {% endfor %}

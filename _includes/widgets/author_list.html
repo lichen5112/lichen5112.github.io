@@ -45,5 +45,9 @@
 {%- endfor -%}
 
 {%- if has_eq_contrib or has_corresponding -%}
-<span class="text-muted ml-1">（{%- if has_eq_contrib -%}<sup>†</sup> 共同一作{%- endif -%}{%- if has_corresponding -%}{%- if has_eq_contrib -%}，{%- endif -%}<sup>*</sup> 通讯作者{%- endif -%}）</span>
+    {%- if page.lang == "en" -%}
+    <span class="text-muted ml-1">({%- if has_eq_contrib -%}<sup>†</sup> Equal contribution{%- endif -%}{%- if has_corresponding -%}{%- if has_eq_contrib -%}, {% endif -%}<sup>*</sup> Corresponding author{%- endif -%})</span>
+    {%- else -%}
+    <span class="text-muted ml-1">（{%- if has_eq_contrib -%}<sup>†</sup> 共同一作{%- endif -%}{%- if has_corresponding -%}{%- if has_eq_contrib -%}，{%- endif -%}<sup>*</sup> 通讯作者{%- endif -%}）</span>
+    {%- endif -%}
 {%- endif -%}

@@ -18,4 +18,17 @@ badges:
   style: badge-meta
 - text: 中文核心
   style: badge-meta
+badges_en:
+- text: CSCD
+  style: badge-meta
+- text: Chinese Core
+  style: badge-meta
+title_en: Evolution and Mechanisms of Rural Multifunctionality Patterns in Jiangsu Province from an Economic Gradient Perspective
+authors_en:
+- Chen Y
+- Qiao W F
+- Li C
+- et al.
+pub_en: Transactions of the Chinese Society of Agricultural Engineering
+pub_post_en: ', 2025, 41(04): 288–298.'
 ---

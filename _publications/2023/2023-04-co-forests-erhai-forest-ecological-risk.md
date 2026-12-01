@@ -19,4 +19,8 @@ authors:
 badges:
 - text: SCI 中科院2区
   style: badge-q2
+badges_en:
+- text: SCI · CAS Q2
+  style: badge-q2
+url: https://doi.org/10.3390/f14071427
 ---

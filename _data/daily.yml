@@ -69,12 +69,24 @@ memes:
 
 # 喜欢的 xxx（预留兴趣栏，随时补充）
 favorites:
+- category: 效率与探索
+  title: AI 工具与可视化
+  note: 喜欢探索各类大模型辅助科研绘图与数据处理，个人主观好用程度排行：
+  ai_ranking:
+  - name: Gemini 4 Neon
+    icon: /assets/images/icons/gemini.svg
+  - name: GPT 6.2 sol
+    icon: /assets/images/icons/openai.svg
+  - name: Kimi k3.1 pro
+    icon: /assets/images/icons/kimi.svg
+  - name: deepseek 4.1 flash
+    icon: /assets/images/icons/deepseek.svg
 - category: 校园日常
   title: 学校里的小猫
   note: 主页头像就是学校里常遇见的小橘猫，很乖很可爱。
-- category: 效率与探索
-  title: AI 工具与可视化
-  note: 喜欢尝试各种大模型辅助科研绘图、数据处理与网页搭建。
-- category: 持续更新中
+- category: 喜欢的句子
   title: 喜欢的书 / 电影 / 风景
-  note: 留个小位置，后续慢慢把喜欢的好物和旅途碎片填进来。
+  quotes:
+  - "“相信的心就是你的魔法”"
+  - "“时间就像一头野驴，跑起来就不停”"
+  - "“滴滴答答，就是时时刻刻”"

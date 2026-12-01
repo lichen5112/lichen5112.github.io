@@ -1,19 +1,46 @@
+{%- if page.lang == "en" -%}
+    {%- assign prof = site.data.profile_en -%}
+    {%- assign nav = site.data.navigation_en -%}
+    {%- assign brand_href = '/en/' -%}
+    {%- assign brand_sub = '' -%}
+    {%- assign menu_txt = 'Menu' -%}
+    {%- assign lang_btn_txt = '中文' -%}
+    {%- assign lang_btn_title = '切换至中文' -%}
+    {%- assign alt_href = page.alt_url | default: '/' -%}
+{%- else -%}
+    {%- assign prof = site.data.profile -%}
+    {%- assign nav = site.data.navigation -%}
+    {%- assign brand_href = '/' -%}
+    {%- assign brand_sub = '学术主页' -%}
+    {%- assign menu_txt = '菜单' -%}
+    {%- assign lang_btn_txt = 'EN' -%}
+    {%- assign lang_btn_title = 'Switch to English' -%}
+    {%- assign alt_href = page.alt_url | default: '/en/' -%}
+{%- endif -%}
 <nav class="navbar navbar-expand-lg navbar-light fixed-top mb-5 shadow-sm">
     <div class="{% if page.container_class %}{{ page.container_class }}{% else %}container-lg{% endif %}">
-        <a class="navbar-brand" href="{{ '/' | relative_url }}"><strong>{{ site.data.profile.navbar_name }}</strong> <span class="text-muted font-weight-normal small ml-1">学术主页</span></a>
-        <button class="navbar-toggler" style="font-size: 0.95em; padding: 0.4em 0.6em;" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="切换导航">
-            <i class="fas fa-bars"></i> 菜单
+        <a class="navbar-brand" href="{{ brand_href | relative_url }}">
+            <strong>{{ prof.navbar_name }}</strong>
+            {% if brand_sub != '' %}<span class="text-muted font-weight-normal small ml-1">{{ brand_sub }}</span>{% endif %}
+        </a>
+        <button class="navbar-toggler" style="font-size: 0.95em; padding: 0.4em 0.6em;" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="{{ menu_txt }}">
+            <i class="fas fa-bars"></i> {{ menu_txt }}
         </button>
 
         <div class="collapse navbar-collapse" id="navbarResponsive">
             <ul class="navbar-nav ml-auto align-items-lg-center">
-                {% for item in site.data.navigation.pages %}
+                {% for item in nav.pages %}
                 <li class="nav-item {% if item.name == page.navbar_title or include.active_page == item.name %}active{% endif %}">
                     <a class="nav-link {% if item.is_page %}nav-link-page{% elsif item.is_soft_page %}nav-link-soft{% endif %}"
                        {% if item.anchor %}data-nav-anchor="{{ item.anchor }}"{% endif %}
                        href="{{ item.url | relative_url }}">{{ item.name }}</a>
                 </li>
                 {% endfor %}
+                <li class="nav-item">
+                    <a class="nav-link nav-link-lang" href="{{ alt_href | relative_url }}" title="{{ lang_btn_title }}">
+                        <i class="fas fa-globe mr-1"></i>{{ lang_btn_txt }}
+                    </a>
+                </li>
             </ul>
         </div>
     </div>

@@ -20,4 +20,20 @@ badges:
   style: badge-meta
 - text: 中文核心
   style: badge-meta
+badges_en:
+- text: CSCD
+  style: badge-meta
+- text: Chinese Core
+  style: badge-meta
+title_en: Spatiotemporal Evolution and Influencing Factors of Habitat Quality in the Sichuan–Yunnan Ecological Barrier Based on Value Assessment
+authors_en:
+- Zheng K J
+- Li C
+- Wu Y M
+- Gao B P
+- Wu Y
+- Li Chan
+pub_en: Journal of Ecology and Rural Environment
+pub_post_en: ', 2022, 38(11): 1377–1387.'
+url: https://www.ere.ac.cn/article/doi/10.19741/j.issn.1673-4831.2021.0816
 ---

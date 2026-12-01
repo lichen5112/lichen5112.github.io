@@ -20,4 +20,19 @@ badges:
   style: badge-meta
 - text: 中文核心
   style: badge-meta
+badges_en:
+- text: CSCD
+  style: badge-meta
+- text: Chinese Core
+  style: badge-meta
+title_en: Spatial Relationship Between Ecosystem Service Value and Human Activity Intensity in the Chengdu–Chongqing Urban Agglomeration
+authors_en:
+- Wu Y
+- Wu Y M
+- Gao B P
+- Li C
+- Zheng K J
+- Li Chan
+pub_en: Research of Soil and Water Conservation
+pub_post_en: ', 2023, 30(01): 173–182.'
 ---

@@ -22,4 +22,21 @@ badges:
   style: badge-meta
 - text: 中文核心
   style: badge-meta
+badges_en:
+- text: CSSCI Extended
+  style: badge-core
+- text: CSCD
+  style: badge-meta
+- text: Chinese Core
+  style: badge-meta
+title_en: Spatiotemporal Coupling and Influencing Factors Between Ecosystem Services and Human Well-Being in the Central Yunnan Urban Agglomeration
+authors_en:
+- Wu Y
+- Wu Y M
+- Gao B P
+- Li C
+- Zheng K J
+- Wang M J
+pub_en: Areal Research and Development
+pub_post_en: ', 2025, 44(03): 135–145+174.'
 ---

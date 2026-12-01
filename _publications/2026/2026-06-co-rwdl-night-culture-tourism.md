@@ -21,4 +21,21 @@ badges:
   style: badge-meta
 - text: 人大复印报刊资料转载
   style: badge-special
+badges_en:
+- text: CSSCI
+  style: badge-core
+- text: CSCD
+  style: badge-meta
+- text: Chinese Core
+  style: badge-meta
+- text: RUC Press Reprint
+  style: badge-special
+title_en: Spatial Pattern and Driving Mechanisms of National Nighttime Cultural and Tourism Consumption Clusters
+authors_en:
+- Wu J Y
+- Chu J G
+- Li C
+pub_en: Human Geography
+pub_post_en: ', 2026, 41(03): 174–183.'
+url: http://rwdl.xisu.edu.cn/CN/10.13959/j.issn.1003-2398.2026.03.017
 ---

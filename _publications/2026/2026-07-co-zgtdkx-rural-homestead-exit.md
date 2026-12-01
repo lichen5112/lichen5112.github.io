@@ -20,4 +20,19 @@ badges:
   style: badge-meta
 - text: 中文核心
   style: badge-meta
+badges_en:
+- text: CSSCI
+  style: badge-core
+- text: CSCD
+  style: badge-meta
+- text: Chinese Core
+  style: badge-meta
+title_en: Optimization Pathways for Compensated Rural Homestead Exit from the Perspective of Farmer Household Differentiation
+authors_en:
+- Tang J
+- Qiao W F
+- Lu C
+- Li C
+pub_en: China Land Science
+pub_post_en: ', 2026, 40(01): 53–62.'
 ---

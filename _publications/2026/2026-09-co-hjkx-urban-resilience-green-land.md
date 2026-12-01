@@ -22,4 +22,22 @@ badges:
   style: badge-meta
 - text: 网络首发
   style: badge-special
+badges_en:
+- text: EI
+  style: badge-q2
+- text: CSCD
+  style: badge-meta
+- text: Chinese Core
+  style: badge-meta
+- text: Online First
+  style: badge-special
+title_en: Synergistic Development of Urban Resilience and Green Land Use Efficiency in the Yangtze River Delta Under Dual-Carbon Goals
+authors_en:
+- Wang D H
+- Qiao W F
+- Li C
+- et al.
+pub_en: Environmental Science
+pub_post_en: ', 2026, doi: 10.13227/j.hjkx.202605269.'
+url: https://doi.org/10.13227/j.hjkx.202605269
 ---

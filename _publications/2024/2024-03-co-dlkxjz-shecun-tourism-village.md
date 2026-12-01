@@ -20,4 +20,20 @@ badges:
   style: badge-meta
 - text: 中文核心
   style: badge-meta
+badges_en:
+- text: CSSCI
+  style: badge-core
+- text: CSCD
+  style: badge-meta
+- text: Chinese Core
+  style: badge-meta
+title_en: 'Processes and Mechanisms of Land Use Transition in Metropolitan Suburban Tourism Villages: A Case Study of Shecun Village, Nanjing'
+authors_en:
+- Qiao W F
+- Chai Y B
+- Wang J W
+- Li C
+pub_en: Progress in Geography
+pub_post_en: ', 2024, 43(06): 1060–1073.'
+url: https://www.progressingeography.com/CN/10.18306/dlkxjz.2024.06.002
 ---

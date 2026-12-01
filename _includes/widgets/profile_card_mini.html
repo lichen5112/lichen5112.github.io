@@ -1,22 +1,29 @@
+{%- if page.lang == "en" -%}
+    {%- assign prof = site.data.profile_en -%}
+    {%- assign mail_tip = "Send email" -%}
+{%- else -%}
+    {%- assign prof = site.data.profile -%}
+    {%- assign mail_tip = "发送邮件" -%}
+{%- endif -%}
 <div class="card border-0 shadow-sm bg-white">
     <div class="card-body px-3 pt-3 pb-3">
-        {% if site.data.profile.portrait_url %}
+        {% if prof.portrait_url %}
         <div class="row">
             <div class="col">
                 <div class="figure d-none d-md-block mb-2">
                     <img
-                        src="{{ site.data.profile.portrait_url | relative_url }}"
+                        src="{{ prof.portrait_url | relative_url }}"
                         class="figure-img img-fluid portrait-frame mb-0"
-                        alt="{{ site.data.profile.portrait_caption | default: site.data.profile.primary_name }}"
+                        alt="{{ prof.portrait_caption | default: prof.primary_name }}"
                         data-toggle="tooltip"
                         data-placement="top"
-                        title="{{ site.data.profile.portrait_caption }}">
+                        title="{{ prof.portrait_caption }}">
                 </div>
                 <div class="mb-2 d-md-none text-center">
                     <img
-                        src="{{ site.data.profile.portrait_url | relative_url }}"
+                        src="{{ prof.portrait_url | relative_url }}"
                         class="rounded-circle portrait-mobile"
-                        alt="{{ site.data.profile.portrait_caption | default: site.data.profile.primary_name }}">
+                        alt="{{ prof.portrait_caption | default: prof.primary_name }}">
                 </div>
             </div>
         </div>
@@ -24,16 +31,16 @@
 
         <div class="row">
             <div class="col text-center">
-                <div class="h4 mb-0">{{ site.data.profile.primary_name }}</div>
-                {% if site.data.profile.secondary_name %}
-                <div class="small text-muted mb-1">{{ site.data.profile.secondary_name }}</div>
+                <div class="h4 mb-0">{{ prof.primary_name }}</div>
+                {% if prof.secondary_name %}
+                <div class="small text-muted mb-1">{{ prof.secondary_name }}</div>
                 {% endif %}
             </div>
         </div>
 
         <div class="row small">
             <div class="col text-center text-profile-position">
-                {% for position in site.data.profile.positions %}
+                {% for position in prof.positions %}
                 <div>{{ position.name }}</div>
                 {% endfor %}
             </div>
@@ -43,33 +50,33 @@
 
         <div class="row small mb-1">
             <div class="col text-center">
-                <a class="email-text text-muted" href="mailto:{{ site.data.profile.email | encode_email }}" title="发送邮件">
-                    <i class="far fa-envelope mr-1"></i>{{ site.data.profile.email }}
+                <a class="email-text text-muted" href="mailto:{{ prof.email | encode_email }}" title="{{ mail_tip }}">
+                    <i class="far fa-envelope mr-1"></i>{{ prof.email }}
                 </a>
             </div>
         </div>
 
         <div class="row pt-1">
             <div class="col text-center d-flex justify-content-center flex-wrap">
-                {% if site.data.profile.gscholar %}
-                {%- if site.data.profile.gscholar contains 'scholar.google' -%}
-                {%- assign gscholar_url = site.data.profile.gscholar -%}
+                {% if prof.gscholar %}
+                {%- if prof.gscholar contains 'scholar.google' -%}
+                {%- assign gscholar_url = prof.gscholar -%}
                 {%- else -%}
-                {%- assign gscholar_url = 'https://scholar.google.com/citations?user=' | append: site.data.profile.gscholar -%}
+                {%- assign gscholar_url = 'https://scholar.google.com/citations?user=' | append: prof.gscholar -%}
                 {%- endif -%}
                 <a class="social-link-pill" target="_blank" rel="noopener noreferrer" href="{{ gscholar_url }}">
                     <i class="ai ai-google-scholar"></i><span>Google Scholar</span>
                 </a>
                 {% endif %}
 
-                {% if site.data.profile.orcid %}
-                <a class="social-link-pill" target="_blank" rel="noopener noreferrer" href="https://orcid.org/{{ site.data.profile.orcid }}">
+                {% if prof.orcid %}
+                <a class="social-link-pill" target="_blank" rel="noopener noreferrer" href="https://orcid.org/{{ prof.orcid }}">
                     <i class="fab fa-orcid"></i><span>ORCID</span>
                 </a>
                 {% endif %}
 
-                {% if site.data.profile.github %}
-                <a class="social-link-pill" target="_blank" rel="noopener noreferrer" href="https://github.com/{{ site.data.profile.github }}">
+                {% if prof.github %}
+                <a class="social-link-pill" target="_blank" rel="noopener noreferrer" href="https://github.com/{{ prof.github }}">
                     <i class="fab fa-github"></i><span>GitHub</span>
                 </a>
                 {% endif %}

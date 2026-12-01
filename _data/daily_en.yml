@@ -1,0 +1,81 @@
+subtitle: "Fragments beyond research — staying dedicated while keeping a sense of humor."
+
+tags:
+- text: Grinding
+  style: tag-blue
+  desc: Leveling up through Ph.D. life
+- text: Ph.D. in Progress
+  style: tag-amber
+  desc: Dissertation & graduation bar loading...
+- text: AI Enthusiast
+  style: tag-teal
+  desc: Exploring LLMs and productivity workflows
+- text: Campus Cat Lover
+  style: tag-rose
+  desc: Never walks past a campus cat without saying hi
+
+essays: []
+
+memes:
+- title: Academic Mode
+  image: /assets/images/memes/meme_01_academic.jpg
+  featured: true
+- title: Office Mode
+  image: /assets/images/memes/meme_02_working.jpg
+  featured: false
+- title: Picking an AI
+  image: /assets/images/memes/meme_03_choosing_ai.jpg
+  featured: true
+- title: Pushing AI Harder
+  image: /assets/images/memes/meme_04_whipping_ai.jpg
+  featured: true
+- title: When the Data Breaks
+  image: /assets/images/memes/meme_05_wrong_data.jpg
+  featured: true
+- title: Major Revision
+  image: /assets/images/memes/meme_06_major_revision.jpg
+  featured: false
+- title: Rejected Again
+  image: /assets/images/memes/meme_07_rejected.jpg
+  featured: false
+- title: Paper Accepted!
+  image: /assets/images/memes/meme_08_accepted.jpg
+  featured: false
+- title: Wait, What?!
+  image: /assets/images/memes/meme_09_surprised.jpg
+  featured: false
+- title: Lunchtime
+  image: /assets/images/memes/meme_10_eating.jpg
+  featured: false
+- title: Commuting
+  image: /assets/images/memes/meme_11_cycling.jpg
+  featured: false
+- title: In Training
+  image: /assets/images/memes/meme_12_practicing.jpg
+  featured: false
+- title: Crazy Thursday
+  image: /assets/images/memes/meme_13_thursday.jpg
+  featured: false
+
+favorites:
+- category: Tools & Exploration
+  title: AI & Visualization
+  note: "Enjoying exploring AI models for research visualization and data analysis. My personal ranking:"
+  ai_ranking:
+  - name: Gemini 4 Neon
+    icon: /assets/images/icons/gemini.svg
+  - name: GPT 6.2 sol
+    icon: /assets/images/icons/openai.svg
+  - name: Kimi k3.1 pro
+    icon: /assets/images/icons/kimi.svg
+  - name: deepseek 4.1 flash
+    icon: /assets/images/icons/deepseek.svg
+- category: Campus Life
+  title: Our Campus Cat
+  note: The homepage avatar is a friendly ginger cat I often meet on campus.
+- category: Favorite Quotes
+  title: Books, Films & Scenery
+  quotes:
+  - '"A believing heart is your magic."'
+  - '"Time is like a wild donkey — once it runs, it never stops."'
+  - '"Tick-tock, moment by moment."'

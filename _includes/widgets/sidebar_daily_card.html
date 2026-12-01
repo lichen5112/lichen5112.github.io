@@ -1,15 +1,40 @@
-{% if site.data.daily %}
+{%- if page.lang == "en" -%}
+    {%- assign daily = site.data.daily_en -%}
+    {%- assign daily_base = '/en/daily' -%}
+    {%- assign card_title = 'Life &amp; Fun' -%}
+    {%- assign more_txt = 'More' -%}
+    {%- assign tag_lbl = 'Tags' -%}
+    {%- assign essay_lbl = 'Essays' -%}
+    {%- assign view_txt = 'View' -%}
+    {%- assign essay_empty = 'Notes &amp; essays coming soon...' -%}
+    {%- assign meme_lbl = 'Favorite Memes' -%}
+    {%- assign all_meme_pre = 'All ' -%}
+    {%- assign all_meme_post = '' -%}
+{%- else -%}
+    {%- assign daily = site.data.daily -%}
+    {%- assign daily_base = '/daily' -%}
+    {%- assign card_title = '日常的我' -%}
+    {%- assign more_txt = '更多' -%}
+    {%- assign tag_lbl = '我的标签' -%}
+    {%- assign essay_lbl = '我的随笔' -%}
+    {%- assign view_txt = '查看' -%}
+    {%- assign essay_empty = '暂未落笔，留给未来的碎片记录…' -%}
+    {%- assign meme_lbl = '喜欢的表情包' -%}
+    {%- assign all_meme_pre = '全部 ' -%}
+    {%- assign all_meme_post = ' 张' -%}
+{%- endif -%}
+{% if daily %}
 <div class="card border-0 shadow-sm bg-white mt-3">
     <div class="px-3 py-2 border-bottom border-gray d-flex justify-content-between align-items-center">
-        <span class="small font-weight-bold text-dark"><i class="fas fa-smile-wink text-primary mr-1"></i>日常的我</span>
-        <a class="small text-muted" href="{{ '/daily' | relative_url }}">更多 <i class="fas fa-angle-right"></i></a>
+        <span class="small font-weight-bold text-dark"><i class="fas fa-smile-wink text-primary mr-1"></i>{{ card_title }}</span>
+        <a class="small text-muted" href="{{ daily_base | relative_url }}">{{ more_txt }} <i class="fas fa-angle-right"></i></a>
     </div>
     <div class="card-body px-3 py-2">
-        {% if site.data.daily.tags %}
+        {% if daily.tags %}
         <div class="mb-2">
-            <div class="sidebar-mini-label mb-1">我的标签</div>
+            <div class="sidebar-mini-label mb-1">{{ tag_lbl }}</div>
             <div class="d-flex flex-wrap">
-                {% for tag in site.data.daily.tags %}
+                {% for tag in daily.tags %}
                 <span class="fun-tag {{ tag.style | default: 'tag-blue' }}"># {{ tag.text }}</span>
                 {% endfor %}
             </div>
@@ -18,27 +43,27 @@
 
         <div class="mb-2 pt-2 border-top border-gray">
             <div class="d-flex justify-content-between align-items-center mb-1">
-                <span class="sidebar-mini-label">我的随笔</span>
-                <a class="sidebar-mini-link" href="{{ '/daily#essays' | relative_url }}">查看</a>
+                <span class="sidebar-mini-label">{{ essay_lbl }}</span>
+                <a class="sidebar-mini-link" href="{{ daily_base | append: '#essays' | relative_url }}">{{ view_txt }}</a>
             </div>
-            {% assign essay_count = site.data.daily.essays | size %}
+            {% assign essay_count = daily.essays | size %}
             {% if essay_count > 0 %}
-                {% for essay in site.data.daily.essays limit:2 %}
+                {% for essay in daily.essays limit:2 %}
                 <div class="small text-truncate text-dark">{{ essay.title }}</div>
                 {% endfor %}
             {% else %}
-                <div class="sidebar-essay-placeholder">暂未落笔，留给未来的碎片记录…</div>
+                <div class="sidebar-essay-placeholder">{{ essay_empty }}</div>
             {% endif %}
         </div>
 
-        {% if site.data.daily.memes %}
+        {% if daily.memes %}
         <div class="pt-2 pb-1 border-top border-gray">
             <div class="d-flex justify-content-between align-items-center mb-1">
-                <span class="sidebar-mini-label">喜欢的表情包</span>
-                <a class="sidebar-mini-link" href="{{ '/daily#memes' | relative_url }}">全部 {{ site.data.daily.memes | size }} 张</a>
+                <span class="sidebar-mini-label">{{ meme_lbl }}</span>
+                <a class="sidebar-mini-link" href="{{ daily_base | append: '#memes' | relative_url }}">{{ all_meme_pre }}{{ daily.memes | size }}{{ all_meme_post }}</a>
             </div>
             <div class="sidebar-meme-grid">
-                {% assign featured_memes = site.data.daily.memes | where: "featured", true %}
+                {% assign featured_memes = daily.memes | where: "featured", true %}
                 {% for meme in featured_memes limit:4 %}
                 <img
                     src="{{ meme.image | relative_url }}"

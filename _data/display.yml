@@ -4,7 +4,7 @@ homepage:
   show_selected_publications: true
   show_projects: true
   show_service: true
-  num_news: 5
+  num_news: 6
 
 # 保留模板出处致谢（MIT License），并明确标注辅助生成代码的大模型
 footer_text: >-

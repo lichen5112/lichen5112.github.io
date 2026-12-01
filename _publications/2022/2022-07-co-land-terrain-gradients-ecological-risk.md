@@ -16,4 +16,8 @@ authors:
 badges:
 - text: SSCI 中科院3区
   style: badge-meta
+badges_en:
+- text: SSCI · CAS Q3
+  style: badge-meta
+url: https://doi.org/10.3390/land11112079
 ---
