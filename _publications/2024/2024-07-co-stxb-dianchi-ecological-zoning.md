@@ -31,5 +31,5 @@ authors_en:
 - et al.
 pub_en: Acta Ecologica Sinica
 pub_post_en: ', 2024, 44(03): 1052–1066.'
-url: https://www.ecologica.cn/stxb/article/abstract/stxb202207061928
+paper_url: https://www.ecologica.cn/stxb/article/abstract/stxb202207061928
 ---

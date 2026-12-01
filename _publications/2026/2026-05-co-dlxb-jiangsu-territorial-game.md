@@ -35,5 +35,5 @@ authors_en:
 - et al.
 pub_en: Acta Geographica Sinica
 pub_post_en: ', 2026, 81(09): 3005–3025.'
-url: https://www.geog.com.cn/CN/Y2026/V81/I9/3005
+paper_url: https://www.geog.com.cn/CN/Y2026/V81/I9/3005
 ---

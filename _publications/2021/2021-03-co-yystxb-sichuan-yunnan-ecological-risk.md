@@ -37,5 +37,5 @@ authors_en:
 - Wu Y
 pub_en: Chinese Journal of Applied Ecology
 pub_post_en: ', 2021, 32(05): 1603–1613.'
-url: https://www.cjae.net/CN/10.13287/j.1001-9332.202105.018
+paper_url: https://www.cjae.net/CN/10.13287/j.1001-9332.202105.018
 ---

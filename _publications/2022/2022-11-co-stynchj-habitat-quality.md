@@ -35,5 +35,5 @@ authors_en:
 - Li Chan
 pub_en: Journal of Ecology and Rural Environment
 pub_post_en: ', 2022, 38(11): 1377–1387.'
-url: https://www.ere.ac.cn/article/doi/10.19741/j.issn.1673-4831.2021.0816
+paper_url: https://www.ere.ac.cn/article/doi/10.19741/j.issn.1673-4831.2021.0816
 ---

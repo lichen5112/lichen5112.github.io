@@ -31,5 +31,5 @@ authors_en:
 - Cheng J J
 pub_en: Acta Ecologica Sinica
 pub_post_en: ', 2025, 45(05): 2311–2325.'
-url: https://www.ecologica.cn/stxb/article/abstract/stxb202404180867
+paper_url: https://www.ecologica.cn/stxb/article/abstract/stxb202404180867
 ---

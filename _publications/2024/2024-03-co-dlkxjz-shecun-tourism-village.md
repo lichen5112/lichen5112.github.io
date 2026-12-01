@@ -35,5 +35,5 @@ authors_en:
 - Li C
 pub_en: Progress in Geography
 pub_post_en: ', 2024, 43(06): 1060–1073.'
-url: https://www.progressingeography.com/CN/10.18306/dlkxjz.2024.06.002
+paper_url: https://www.progressingeography.com/CN/10.18306/dlkxjz.2024.06.002
 ---

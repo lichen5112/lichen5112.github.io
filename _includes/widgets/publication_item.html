@@ -40,8 +40,8 @@
         <div class="col-12 px-3 px-md-4 py-3">
         {% endif %}
             <div class="pub-title mb-1">
-                {% if item.url %}
-                <a class="pub-title-link" href="{{ item.url }}" target="_blank" rel="noopener noreferrer">{{ disp_title }}</a>
+                {% if item.paper_url %}
+                <a class="pub-title-link" href="{{ item.paper_url }}" target="_blank" rel="noopener noreferrer">{{ disp_title }}</a>
                 {% else %}
                 {{ disp_title }}
                 {% endif %}
@@ -57,13 +57,13 @@
                 {% endif %}
             </div>
 
-            {% if disp_badges or item.url %}
+            {% if disp_badges or item.paper_url %}
             <div class="pub-badges">
                 {% for badge in disp_badges %}
                 <span class="badge-acad {{ badge.style | default: 'badge-meta' }}">{{ badge.text }}</span>
                 {% endfor %}
-                {% if item.url %}
-                <a class="badge-acad badge-link" href="{{ item.url }}" target="_blank" rel="noopener noreferrer">
+                {% if item.paper_url %}
+                <a class="badge-acad badge-link" href="{{ item.paper_url }}" target="_blank" rel="noopener noreferrer">
                     <i class="fas fa-external-link-alt mr-1" style="font-size: 0.65rem;"></i>{{ paper_link_txt }}
                 </a>
                 {% endif %}

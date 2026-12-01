@@ -42,5 +42,5 @@ authors_en:
 pub_en: Acta Ecologica Sinica
 pub_post_en: ', 2023, 43(19): 8153–8166.'
 cover_caption_en: Fig. 6 Current density and optimization zoning of ecological security pattern in Dali City (Acta Ecologica Sinica, 2023)
-url: https://kns.cnki.net/kcms/detail/11.2031.Q.20230515.0949.003.html
+paper_url: https://kns.cnki.net/kcms/detail/11.2031.Q.20230515.0949.003.html
 ---

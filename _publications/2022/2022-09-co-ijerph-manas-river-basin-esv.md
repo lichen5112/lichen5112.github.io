@@ -25,5 +25,5 @@ badges:
 badges_en:
 - text: SCI/SSCI · CAS Q3
   style: badge-meta
-url: https://doi.org/10.3390/ijerph19106216
+paper_url: https://doi.org/10.3390/ijerph19106216
 ---

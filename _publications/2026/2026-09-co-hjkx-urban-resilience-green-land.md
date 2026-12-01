@@ -39,5 +39,5 @@ authors_en:
 - et al.
 pub_en: Environmental Science
 pub_post_en: ', 2026, doi: 10.13227/j.hjkx.202605269.'
-url: https://doi.org/10.13227/j.hjkx.202605269
+paper_url: https://doi.org/10.13227/j.hjkx.202605269
 ---

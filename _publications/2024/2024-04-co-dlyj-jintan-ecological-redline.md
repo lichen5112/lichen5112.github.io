@@ -35,5 +35,5 @@ authors_en:
 - Li C
 pub_en: Geographical Research
 pub_post_en: ', 2024, 43(08): 2141–2157.'
-url: https://www.dlyj.ac.cn/CN/Y2024/V43/I8/2141
+paper_url: https://www.dlyj.ac.cn/CN/Y2024/V43/I8/2141
 ---

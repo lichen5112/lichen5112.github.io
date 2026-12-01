@@ -32,5 +32,5 @@ authors_en:
 pub_en: Research of Soil and Water Conservation
 pub_post_en: ', 2022, 29(02): 389–397.'
 cover_caption_en: Fig. 3 Spatiotemporal evolution of coupling coordination types in the Central Yunnan Urban Agglomeration (Research of Soil and Water Conservation, 2022)
-url: https://doi.org/10.13869/j.cnki.rswc.20210930.004
+paper_url: https://doi.org/10.13869/j.cnki.rswc.20210930.004
 ---

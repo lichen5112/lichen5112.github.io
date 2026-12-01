@@ -25,5 +25,5 @@ badges_en:
   style: badge-q1
 - text: JCR Q1
   style: badge-meta
-url: https://doi.org/10.1016/j.habitatint.2026.104011
+paper_url: https://doi.org/10.1016/j.habitatint.2026.104011
 ---
