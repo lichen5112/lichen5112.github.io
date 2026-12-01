@@ -34,5 +34,5 @@ authors_en:
 pub_en: Resource Development & Market
 pub_post_en: ', 2023, 39(08): 1012–1021.'
 cover_caption_en: Fig. 4 Spatial distribution of multidimensional new urbanization quality in Yunnan Province (Resource Development & Market, 2023)
-url: https://ztkb.cbpt.cnki.net/portal/journal/portal/client/paper/925fa850063c006b0fed6d498d54966a
+paper_url: https://ztkb.cbpt.cnki.net/portal/journal/portal/client/paper/925fa850063c006b0fed6d498d54966a
 ---

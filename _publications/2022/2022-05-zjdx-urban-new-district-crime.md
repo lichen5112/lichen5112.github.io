@@ -36,5 +36,5 @@ authors_en:
 pub_en: Journal of Zhejiang University (Science Edition)
 pub_post_en: ', 2022, 49(02): 219–228.'
 cover_caption_en: Fig. 4 Spatial distribution of crime quantity and harm degree hotspots in Chenggong District, 2015–2019 (Journal of Zhejiang University (Science Edition), 2022)
-url: https://doi.org/10.3785/j.issn.1008-9497.2022.02.011
+paper_url: https://doi.org/10.3785/j.issn.1008-9497.2022.02.011
 ---

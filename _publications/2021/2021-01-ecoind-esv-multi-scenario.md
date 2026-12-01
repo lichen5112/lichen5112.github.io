@@ -29,5 +29,5 @@ badges_en:
   style: badge-q2
 - text: JCR Q1
   style: badge-meta
-url: https://doi.org/10.1016/j.ecolind.2021.108328
+paper_url: https://doi.org/10.1016/j.ecolind.2021.108328
 ---

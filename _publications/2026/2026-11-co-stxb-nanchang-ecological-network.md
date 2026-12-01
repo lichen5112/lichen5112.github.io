@@ -33,5 +33,5 @@ authors_en:
 - Wang M J
 pub_en: Acta Ecologica Sinica
 pub_post_en: ', 2026, 46(19): 10381–10399.'
-url: https://www.ecologica.cn/stxb/article/abstract/stxb202508222187
+paper_url: https://www.ecologica.cn/stxb/article/abstract/stxb202508222187
 ---

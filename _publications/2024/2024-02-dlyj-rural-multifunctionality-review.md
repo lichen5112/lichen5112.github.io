@@ -44,5 +44,5 @@ authors_en:
 pub_en: Geographical Research
 pub_post_en: ', 2024, 43(06): 1556–1571.'
 cover_caption_en: Fig. 2 Analytical framework for coupling rural multifunctional evolution and land use transitions (Geographical Research, 2024)
-url: https://doi.org/10.11821/dlyj020231124
+paper_url: https://doi.org/10.11821/dlyj020231124
 ---

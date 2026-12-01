@@ -42,5 +42,5 @@ authors_en:
 pub_en: Economic Geography
 pub_post_en: ', 2025, 45(04): 157–167.'
 cover_caption_en: Fig. 1 Conceptual framework of local and tele-coupling between urbanization and ecosystem health (Economic Geography, 2025)
-url: https://doi.org/10.15957/j.cnki.jjdl.2025.04.015
+paper_url: https://doi.org/10.15957/j.cnki.jjdl.2025.04.015
 ---

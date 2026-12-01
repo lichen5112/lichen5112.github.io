@@ -31,5 +31,5 @@ authors_en:
 - et al.
 pub_en: Chinese Journal of Applied Ecology
 pub_post_en: ', 2024, 35(10): 2842–2852.'
-url: https://www.cjae.net/CN/Y2024/V35/I10/2842
+paper_url: https://www.cjae.net/CN/Y2024/V35/I10/2842
 ---

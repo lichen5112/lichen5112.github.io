@@ -19,5 +19,5 @@ badges:
 badges_en:
 - text: SSCI · CAS Q3
   style: badge-meta
-url: https://doi.org/10.3390/land11112079
+paper_url: https://doi.org/10.3390/land11112079
 ---

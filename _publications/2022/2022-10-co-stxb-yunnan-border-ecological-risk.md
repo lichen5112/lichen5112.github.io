@@ -35,5 +35,5 @@ authors_en:
 - Li Chan
 pub_en: Acta Ecologica Sinica
 pub_post_en: ', 2022, 42(18): 7458–7469.'
-url: https://www.ecologica.cn/stxb/article/abstract/stxb202204241134
+paper_url: https://www.ecologica.cn/stxb/article/abstract/stxb202204241134
 ---

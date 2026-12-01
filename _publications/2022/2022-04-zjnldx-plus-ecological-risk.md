@@ -36,5 +36,5 @@ authors_en:
 pub_en: Journal of Zhejiang A&F University
 pub_post_en: ', 2022, 39(01): 84–94.'
 cover_caption_en: Fig. 4 Spatial distribution of landscape ecological risk levels under multi-scenarios in 2030 (Journal of Zhejiang A&F University, 2022)
-url: https://doi.org/10.11833/j.issn.2095-0756.20210237
+paper_url: https://doi.org/10.11833/j.issn.2095-0756.20210237
 ---

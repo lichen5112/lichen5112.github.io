@@ -22,5 +22,5 @@ badges:
 badges_en:
 - text: SCI · CAS Q2
   style: badge-q2
-url: https://doi.org/10.1007/s11442-025-2431-3
+paper_url: https://doi.org/10.1007/s11442-025-2431-3
 ---

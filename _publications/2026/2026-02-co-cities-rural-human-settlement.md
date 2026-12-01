@@ -23,5 +23,5 @@ badges_en:
   style: badge-q1
 - text: JCR Q1
   style: badge-meta
-url: https://www.sciencedirect.com/science/article/abs/pii/S0264275126011054
+paper_url: https://www.sciencedirect.com/science/article/abs/pii/S0264275126011054
 ---

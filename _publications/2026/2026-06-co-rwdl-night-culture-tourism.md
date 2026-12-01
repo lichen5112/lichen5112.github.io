@@ -37,5 +37,5 @@ authors_en:
 - Li C
 pub_en: Human Geography
 pub_post_en: ', 2026, 41(03): 174–183.'
-url: http://rwdl.xisu.edu.cn/CN/10.13959/j.issn.1003-2398.2026.03.017
+paper_url: http://rwdl.xisu.edu.cn/CN/10.13959/j.issn.1003-2398.2026.03.017
 ---

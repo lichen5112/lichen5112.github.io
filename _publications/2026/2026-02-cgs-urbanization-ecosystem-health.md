@@ -25,5 +25,5 @@ badges_en:
   style: badge-q2
 - text: JCR Q2
   style: badge-meta
-url: https://doi.org/10.1007/s11769-026-1619-5
+paper_url: https://doi.org/10.1007/s11769-026-1619-5
 ---

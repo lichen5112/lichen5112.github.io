@@ -42,5 +42,5 @@ authors_en:
 pub_en: Economic Geography
 pub_post_en: ', 2022, 42(04): 220–229.'
 cover_caption_en: Fig. 1 Spatial distribution of rural settlement patches, density, and Voronoi diagrams around Erhai Lake (Economic Geography, 2022)
-url: https://doi.org/10.15957/j.cnki.jjdl.2022.04.024
+paper_url: https://doi.org/10.15957/j.cnki.jjdl.2022.04.024
 ---

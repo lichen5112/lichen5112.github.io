@@ -20,5 +20,5 @@ authors_en:
 pub_en: Journal of Subtropical Resources and Environment
 pub_post_en: ', 2021, 16(03): 53–62.'
 cover_caption_en: Fig. 2 Spatial changes in the comprehensive land use degree index in Kaiyuan Central Town (Journal of Subtropical Resources and Environment, 2021)
-url: https://fjdl.cbpt.cnki.net/portal/journal/portal/client/paper/d516aff7c7068666addde83791bee7a7
+paper_url: https://fjdl.cbpt.cnki.net/portal/journal/portal/client/paper/d516aff7c7068666addde83791bee7a7
 ---
