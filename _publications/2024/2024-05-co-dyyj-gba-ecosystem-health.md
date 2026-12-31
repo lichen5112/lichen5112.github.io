@@ -15,6 +15,8 @@ authors:
 - 李琛
 - 郑可君
 - 王梦娇
+cover: /assets/images/covers/2024-05-co-dyyj-gba-ecosystem-health.jpg
+cover_caption: 图3 2000年和2020年大湾区生态系统健康等级空间分布（地域研究与开发，2024）
 badges:
 - text: CSSCI 扩展版
   style: badge-core
@@ -39,4 +41,5 @@ authors_en:
 - Wang M J
 pub_en: Areal Research and Development
 pub_post_en: ', 2024, 43(05): 145–151.'
+cover_caption_en: Fig. 3 Spatial distribution of ecosystem health classes in the Greater Bay Area in 2000 and 2020 (Areal Research and Development, 2024)
 ---

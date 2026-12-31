@@ -23,7 +23,7 @@ short_bio: >-
     现为<strong>南京师范大学地理科学学院</strong>人文地理学在读博士研究生。主要关注<strong>土地利用转型</strong>、<strong>乡村地域多功能演化</strong>、<strong>城乡发展与土地利用</strong>以及<strong>生态系统服务与生态安全</strong>等研究方向。
   </p>
   <p class="mb-0">
-    主持江苏省研究生科研创新计划及云南师范大学研究生科研创新基金项目，参与多项国家自然科学基金、国家社会科学基金及省级重点科研项目。在 <em>Habitat International</em>、<em>GIScience &amp; Remote Sensing</em>、<em>Journal of Cleaner Production</em>、<em>Chinese Geographical Science</em>、<em>Ecological Indicators</em> 以及《地理研究》《经济地理》《生态学报》《长江流域资源与环境》等国内外学术期刊发表论文 40 余篇（其中第一/通讯作者论文 16 篇，2 篇 SCI 论文入选 ESI 高被引论文），获授权发明专利 1 项；担任国际期刊 <em>Ecological Indicators</em> Advisory Board Member 及二十余本国际期刊审稿人。
+    主持江苏省研究生科研创新计划及云南师范大学研究生科研创新基金项目，参与多项国家自然科学基金、国家社会科学基金及省级重点科研项目。在 <em>Habitat International</em>、<em>GIScience &amp; Remote Sensing</em>、<em>Journal of Cleaner Production</em>、<em>Chinese Geographical Science</em>、<em>Ecological Indicators</em> 以及《地理研究》《经济地理》《生态学报》《长江流域资源与环境》等国内外学术期刊发表论文 40 余篇（其中第一/通讯作者论文 16 篇，2 篇 SCI 论文入选 ESI 高被引论文），入选 2024年、2025年、2026年中国知网高被引学者TOP1%，获授权发明专利 1 项；担任国际期刊 <em>Ecological Indicators</em> Advisory Board Member 及二十余本国际期刊审稿人。
   </p>
 
 portrait_url: /assets/images/photos/cat_avatar.jpg
@@ -137,6 +137,8 @@ service:
     cover: /assets/images/journals/applied_water_science.jpg
   - name: Journal for Nature Conservation
     cover: /assets/images/journals/journal_nature_conservation.jpg
+  - name: Journal of Arid Environments
+    cover: /assets/images/journals/journal_of_arid_environments.jpg
   - name: Physics and Chemistry of the Earth, Parts A/B/C
     cover: /assets/images/journals/physics_chemistry_earth.jpg
   - name: Regional Studies in Marine Science

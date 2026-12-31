@@ -13,6 +13,8 @@ authors:
 - 吴映梅
 - 李琛
 - 等
+cover: /assets/images/covers/2026-10-co-hjkx-central-yunnan-urban-expansion.jpg
+cover_caption: 图4 1990—2020年滇中城市群生态系统健康及各指标时空变化（环境科学，2026）
 badges:
 - text: EI
   style: badge-q2
@@ -35,4 +37,5 @@ authors_en:
 - et al.
 pub_en: Environmental Science
 pub_post_en: ', 2026, 47(01): 506–516.'
+cover_caption_en: Fig. 4 Spatiotemporal changes in ecosystem health and its indicators in the Central Yunnan Urban Agglomeration from 1990 to 2020 (Environmental Science, 2026)
 ---

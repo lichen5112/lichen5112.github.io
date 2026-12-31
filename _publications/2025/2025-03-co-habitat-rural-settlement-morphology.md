@@ -14,6 +14,8 @@ authors:
 - Gao H X
 - Li C
 - Song X Q
+cover: /assets/images/covers/2025-03-co-habitat-rural-settlement-morphology.jpg
+cover_caption: Fig. 1 A holistic mechanism framework for correlation between settlement morphology and facility accessibility in rural settlement clusters (Habitat International, 2025)
 badges:
 - text: SSCI 中科院1区 TOP
   style: badge-q1

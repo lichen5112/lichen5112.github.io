@@ -12,6 +12,8 @@ authors:
 - 吴佳倚
 - 储建国
 - 李琛
+cover: /assets/images/covers/2026-06-co-rwdl-night-culture-tourism.jpg
+cover_caption: 图2 不同类型国家级夜间文化和旅游消费集聚区核密度图（人文地理，2026）
 badges:
 - text: CSSCI
   style: badge-core
@@ -37,5 +39,6 @@ authors_en:
 - Li C
 pub_en: Human Geography
 pub_post_en: ', 2026, 41(03): 174–183.'
+cover_caption_en: Fig. 2 Kernel density distribution of different types of national nighttime cultural and tourism consumption clusters (Human Geography, 2026)
 paper_url: http://rwdl.xisu.edu.cn/CN/10.13959/j.issn.1003-2398.2026.03.017
 ---

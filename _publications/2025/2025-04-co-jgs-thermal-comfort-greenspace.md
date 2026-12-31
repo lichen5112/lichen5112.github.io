@@ -16,6 +16,8 @@ authors:
 - He W
 - Li C
 - Su W Z
+cover: /assets/images/covers/2025-04-co-jgs-thermal-comfort-greenspace.jpg
+cover_caption: Fig. 3 Modeling framework for matching patterns of greenspace supply and cooling demand (Journal of Geographical Sciences, 2025)
 badges:
 - text: SCI 中科院2区
   style: badge-q2

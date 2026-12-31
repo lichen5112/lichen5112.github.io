@@ -13,6 +13,8 @@ authors:
 - 吴映梅
 - 李琛
 - 等
+cover: /assets/images/covers/2024-06-co-yystxb-habitat-quality-simulation.jpg
+cover_caption: 图10 2030年不同情景下滇中城市群生境质量结构的空间分布（应用生态学报，2024）
 badges:
 - text: CSCD
   style: badge-meta
@@ -31,5 +33,6 @@ authors_en:
 - et al.
 pub_en: Chinese Journal of Applied Ecology
 pub_post_en: ', 2024, 35(10): 2842–2852.'
+cover_caption_en: Fig. 10 Spatial distribution of habitat quality structure in the Central Yunnan Urban Agglomeration under different scenarios in 2030 (Chinese Journal of Applied Ecology, 2024)
 paper_url: https://www.cjae.net/CN/Y2024/V35/I10/2842
 ---

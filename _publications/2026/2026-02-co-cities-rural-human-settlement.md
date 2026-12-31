@@ -13,6 +13,8 @@ authors:
 - Qiao W F
 - Li C
 - et al.
+cover: /assets/images/covers/2026-02-co-cities-rural-human-settlement.jpg
+cover_caption: Fig. 1 A holistic analytical framework for the evolution of rural human–settlement coordination from a population–land–building perspective (Cities, 2026)
 badges:
 - text: SSCI 中科院1区 TOP
   style: badge-q1

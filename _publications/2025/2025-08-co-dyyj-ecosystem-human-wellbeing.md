@@ -15,6 +15,8 @@ authors:
 - 李琛
 - 郑可君
 - 王梦娇
+cover: /assets/images/covers/2025-08-co-dyyj-ecosystem-human-wellbeing.jpg
+cover_caption: 图4 2010—2020年滇中城市群生态系统服务与人类福祉耦合协调度空间变化（地域研究与开发，2025）
 badges:
 - text: CSSCI 扩展版
   style: badge-core
@@ -39,4 +41,5 @@ authors_en:
 - Wang M J
 pub_en: Areal Research and Development
 pub_post_en: ', 2025, 44(03): 135–145+174.'
+cover_caption_en: Fig. 4 Spatial evolution of coupling coordination between ecosystem services and human well-being in the Central Yunnan Urban Agglomeration from 2010 to 2020 (Areal Research and Development, 2025)
 ---

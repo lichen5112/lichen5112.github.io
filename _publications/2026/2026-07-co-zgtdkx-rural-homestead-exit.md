@@ -13,6 +13,8 @@ authors:
 - 乔伟峰
 - 卢诚
 - 李琛
+cover: /assets/images/covers/2026-07-co-zgtdkx-rural-homestead-exit.jpg
+cover_caption: 图1 农户分化视角下农村宅基地有偿退出路径的优化策略（中国土地科学，2026）
 badges:
 - text: CSSCI
   style: badge-core
@@ -35,4 +37,6 @@ authors_en:
 - Li C
 pub_en: China Land Science
 pub_post_en: ', 2026, 40(01): 53–62.'
+cover_caption_en: Fig. 1 Optimization strategies for compensated rural residential land withdrawal pathways from the perspective of rural household differentiation (China Land Science, 2026)
+paper_url: https://www.chinalandscience.com.cn/zgtdkx/article/abstract/20250923
 ---

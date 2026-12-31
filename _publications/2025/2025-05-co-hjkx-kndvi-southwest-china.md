@@ -13,6 +13,8 @@ authors:
 - 于飞
 - 李琛
 - 等
+cover: /assets/images/covers/2025-05-co-hjkx-kndvi-southwest-china.jpg
+cover_caption: 图4 西南地区植被kNDVI空间变化趋势（环境科学，2025）
 badges:
 - text: EI
   style: badge-q2
@@ -35,4 +37,5 @@ authors_en:
 - et al.
 pub_en: Environmental Science
 pub_post_en: ', 2025, 46(10): 6344–6355.'
+cover_caption_en: Fig. 4 Spatial variation trend of vegetation kNDVI in Southwest China (Environmental Science, 2025)
 ---

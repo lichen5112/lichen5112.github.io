@@ -14,6 +14,8 @@ authors:
 - Tang J
 - Li C
 - Wang D H
+cover: /assets/images/covers/2026-04-co-jrs-non-grain-cultivated-land.jpg
+cover_caption: Fig. 5 Driving mechanism of non-grain production of cultivated land (Journal of Rural Studies, 2026)
 badges:
 - text: SSCI 中科院1区 TOP
   style: badge-q1

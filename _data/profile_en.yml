@@ -23,7 +23,7 @@ short_bio: >-
     I am currently a Ph.D. candidate in Human Geography at the <strong>School of Geography, Nanjing Normal University</strong>. My research focuses on <strong>land use transition</strong>, <strong>rural multifunctionality evolution</strong>, <strong>urban–rural development and land use</strong>, and <strong>ecosystem services and ecological security</strong>.
   </p>
   <p class="mb-0">
-    I have led graduate research innovation projects funded by Jiangsu Province and Yunnan Normal University, and participated in multiple projects supported by the National Natural Science Foundation of China (NSFC), the National Social Science Fund of China (NSSFC), and provincial key programs. I have published over 40 peer-reviewed articles (including 16 as first or corresponding author, with 2 ESI Highly Cited Papers) in journals such as <em>Habitat International</em>, <em>GIScience &amp; Remote Sensing</em>, <em>Journal of Cleaner Production</em>, <em>Chinese Geographical Science</em>, <em>Ecological Indicators</em>, <em>Geographical Research</em>, <em>Economic Geography</em>, and <em>Acta Ecologica Sinica</em>, along with 1 granted invention patent. I serve as an Advisory Board Member of <em>Ecological Indicators</em> and review for over 20 international journals.
+    I have led graduate research innovation projects funded by Jiangsu Province and Yunnan Normal University, and participated in multiple projects supported by the National Natural Science Foundation of China (NSFC), the National Social Science Fund of China (NSSFC), and provincial key programs. I have published over 40 peer-reviewed articles (including 16 as first or corresponding author, with 2 ESI Highly Cited Papers) in journals such as <em>Habitat International</em>, <em>GIScience &amp; Remote Sensing</em>, <em>Journal of Cleaner Production</em>, <em>Chinese Geographical Science</em>, <em>Ecological Indicators</em>, <em>Geographical Research</em>, <em>Economic Geography</em>, and <em>Acta Ecologica Sinica</em>, and hold 1 granted invention patent. I was named among the CNKI Top 1% Highly Cited Scholars (2024, 2025, 2026), and serve as an Advisory Board Member of <em>Ecological Indicators</em> as well as a reviewer for over 20 international journals.
   </p>
 
 portrait_url: /assets/images/photos/cat_avatar.jpg
@@ -137,6 +137,8 @@ service:
     cover: /assets/images/journals/applied_water_science.jpg
   - name: Journal for Nature Conservation
     cover: /assets/images/journals/journal_nature_conservation.jpg
+  - name: Journal of Arid Environments
+    cover: /assets/images/journals/journal_of_arid_environments.jpg
   - name: Physics and Chemistry of the Earth, Parts A/B/C
     cover: /assets/images/journals/physics_chemistry_earth.jpg
   - name: Regional Studies in Marine Science

@@ -13,6 +13,8 @@ authors:
 - Tao C C
 - Li C
 - et al.
+cover: /assets/images/covers/2026-03-co-jcp-avian-biodiversity.jpg
+cover_caption: Fig. 16 Differences in resistance surfaces for constructing ecological security patterns using different methods (Journal of Cleaner Production, 2026)
 badges:
 - text: SCI 中科院1区 TOP
   style: badge-q1

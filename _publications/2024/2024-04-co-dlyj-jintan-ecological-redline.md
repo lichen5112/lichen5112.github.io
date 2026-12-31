@@ -13,6 +13,8 @@ authors:
 - 乔伟峰
 - 李语旻
 - 李琛
+cover: /assets/images/covers/2024-04-co-dlyj-jintan-ecological-redline.jpg
+cover_caption: 图5 金坛区生态安全格局构建（地理研究，2024）
 badges:
 - text: CSSCI
   style: badge-core
@@ -35,5 +37,6 @@ authors_en:
 - Li C
 pub_en: Geographical Research
 pub_post_en: ', 2024, 43(08): 2141–2157.'
+cover_caption_en: Fig. 5 Construction of ecological security pattern in Jintan District (Geographical Research, 2024)
 paper_url: https://www.dlyj.ac.cn/CN/Y2024/V43/I8/2141
 ---

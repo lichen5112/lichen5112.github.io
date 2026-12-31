@@ -13,6 +13,8 @@ authors:
 - 吴映梅
 - 李琛
 - 等
+cover: /assets/images/covers/2024-07-co-stxb-dianchi-ecological-zoning.jpg
+cover_caption: 图10 滇池流域风险-质量综合生态环境区（生态学报，2024）
 badges:
 - text: CSCD
   style: badge-meta
@@ -31,5 +33,6 @@ authors_en:
 - et al.
 pub_en: Acta Ecologica Sinica
 pub_post_en: ', 2024, 44(03): 1052–1066.'
+cover_caption_en: Fig. 10 Risk–quality comprehensive eco-environmental zoning in the Dianchi Lake Basin (Acta Ecologica Sinica, 2024)
 paper_url: https://www.ecologica.cn/stxb/article/abstract/stxb202207061928
 ---

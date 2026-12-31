@@ -13,6 +13,8 @@ authors:
 - 乔伟峰
 - 李琛
 - 成晶晶
+cover: /assets/images/covers/2025-06-co-stxb-jiangsu-land-use-transition.jpg
+cover_caption: 图4 2000—2020年结构-功能-胁迫和生态环境质量空间分布（生态学报，2025）
 badges:
 - text: CSCD
   style: badge-meta
@@ -31,5 +33,6 @@ authors_en:
 - Cheng J J
 pub_en: Acta Ecologica Sinica
 pub_post_en: ', 2025, 45(05): 2311–2325.'
+cover_caption_en: Fig. 4 Spatial distribution of structure-function-stress and eco-environmental quality in Jiangsu Province from 2000 to 2020 (Acta Ecologica Sinica, 2025)
 paper_url: https://www.ecologica.cn/stxb/article/abstract/stxb202404180867
 ---

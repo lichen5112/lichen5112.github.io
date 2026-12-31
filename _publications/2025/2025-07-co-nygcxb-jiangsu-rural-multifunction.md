@@ -13,6 +13,8 @@ authors:
 - 乔伟峰
 - 李琛
 - 等
+cover: /assets/images/covers/2025-07-co-nygcxb-jiangsu-rural-multifunction.jpg
+cover_caption: 图5 经济梯度分异视角下乡村地域多功能影响机制（农业工程学报，2025）
 badges:
 - text: CSCD
   style: badge-meta
@@ -31,4 +33,5 @@ authors_en:
 - et al.
 pub_en: Transactions of the Chinese Society of Agricultural Engineering
 pub_post_en: ', 2025, 41(04): 288–298.'
+cover_caption_en: Fig. 5 Influence mechanism of rural regional multifunctionality from the perspective of economic gradient differentiation (Transactions of the Chinese Society of Agricultural Engineering, 2025)
 ---

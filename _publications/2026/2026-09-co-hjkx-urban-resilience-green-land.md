@@ -13,6 +13,8 @@ authors:
 - 乔伟峰
 - 李琛
 - 等
+cover: /assets/images/covers/2026-09-co-hjkx-urban-resilience-green-land.jpg
+cover_caption: 图4 长三角城市韧性与城市土地绿色利用效率耦合协调水平（环境科学，2026）
 badges:
 - text: EI
   style: badge-q2
@@ -39,5 +41,6 @@ authors_en:
 - et al.
 pub_en: Environmental Science
 pub_post_en: ', 2026, doi: 10.13227/j.hjkx.202605269.'
+cover_caption_en: Fig. 4 Coupling and coordination level between urban resilience and green land use efficiency in the Yangtze River Delta (Environmental Science, 2026)
 paper_url: https://doi.org/10.13227/j.hjkx.202605269
 ---

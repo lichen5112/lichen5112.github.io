@@ -14,6 +14,8 @@ authors:
 - 虞涵
 - 李琛
 - 王梦娇
+cover: /assets/images/covers/2026-11-co-stxb-nanchang-ecological-network.jpg
+cover_caption: 图13 不同攻击场景下网络连通鲁棒性（生态学报，2026）
 badges:
 - text: CSCD
   style: badge-meta
@@ -33,5 +35,6 @@ authors_en:
 - Wang M J
 pub_en: Acta Ecologica Sinica
 pub_post_en: ', 2026, 46(19): 10381–10399.'
+cover_caption_en: Fig. 13 Network connectivity robustness under different attack scenarios (Acta Ecologica Sinica, 2026)
 paper_url: https://www.ecologica.cn/stxb/article/abstract/stxb202508222187
 ---
